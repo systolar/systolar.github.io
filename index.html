@@ -9,12 +9,16 @@
   <meta name="keywords" content="SYSTOLAR, سيستولار, Mostafa Ahmed, مصطفى أحمد, ECG-Master Studio, 3D ECG Simulator, MedTech, Cardiology Simulator, BSNU, Systolar Display" />
   <meta name="author" content="Mostafa Ahmed (SYSTOLAR)" />
   <link rel="canonical" href="https://systolar.github.io/" />
+  <meta property="og:site_name" content="SYSTOLAR" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://systolar.github.io/" />
   <meta property="og:title" content="SYSTOLAR (سيستولار) — Mostafa Ahmed | Medicine × Code × Art" />
-  <meta property="og:description" content="Official bilingual portfolio of SYSTOLAR (سيستولار) by Mostafa Ahmed (مصطفى أحمد) — ECG-Master Studio 3D Cardiac Dipole Simulator, MedTech systems, and original visual art." />
-  <meta property="og:image" content="https://systolar.github.io/assets/hero_davinci_heart.jpg" />
+  <meta property="og:description" content="Official bilingual portfolio of SYSTOLAR (سيستولار) by Mostafa Ahmed (مصطفى أحمد) — ECG-Master Studio v4.1 3D Cardiac Dipole Simulator, MedTech systems, and Brand Codex." />
+  <meta property="og:image" content="https://systolar.github.io/assets/brand_showcase_banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
@@ -25,7 +29,8 @@
         "@type": "WebSite",
         "@id": "https://systolar.github.io/#website",
         "url": "https://systolar.github.io/",
-        "name": "SYSTOLAR (سيستولار) — Mostafa Ahmed",
+        "name": "SYSTOLAR",
+        "alternateName": ["سيستولار", "Mostafa Ahmed × SYSTOLAR"],
         "inLanguage": ["en", "ar"]
       },
       {
@@ -34,6 +39,7 @@
         "name": "Mostafa Ahmed",
         "alternateName": ["مصطفى أحمد", "SYSTOLAR", "سيستولار"],
         "url": "https://systolar.github.io/",
+        "image": "https://systolar.github.io/assets/avatar_1080x1080.png",
         "jobTitle": "Medical Student & MedTech Software Architect",
         "sameAs": [
           "https://github.com/systolar",
@@ -47,7 +53,7 @@
         "name": "SYSTOLAR",
         "alternateName": "سيستولار",
         "url": "https://systolar.github.io/",
-        "logo": "https://systolar.github.io/assets/avatar_systolar_seal.jpg",
+        "logo": "https://systolar.github.io/assets/favicon-192.png",
         "founder": { "@id": "https://systolar.github.io/#person" },
         "sameAs": [
           "https://github.com/systolar",
@@ -59,9 +65,12 @@
       {
         "@type": "SoftwareApplication",
         "name": "ECG-Master Studio",
+        "softwareVersion": "4.1.0.0",
         "applicationCategory": "MedicalApplication",
         "operatingSystem": "Windows",
         "url": "https://apps.microsoft.com/detail/9NFN8L4G6Q47",
+        "downloadUrl": "https://systolar.github.io/downloads/ECG-MasterStudio_4.1.0.0_Setup.exe",
+        "screenshot": "https://systolar.github.io/assets/ecg_master_screenshot.png",
         "creator": { "@id": "https://systolar.github.io/#organization" }
       }
     ]
@@ -69,6 +78,21 @@
   </script>
 </head>
 <body>
+  <!-- Cinematic Opening Curtain (skips on reduced motion or ?instant=1) -->
+  <div id="cinemaCurtain" class="cinema-curtain" aria-hidden="true">
+    <div class="curtain-inner">
+      <div class="curtain-emblem">
+        <img src="assets/systolar_seal_dark.svg" alt="" class="curtain-seal" />
+      </div>
+      <div class="curtain-title" dir="ltr">SYSTOLAR <span class="cu">×</span> سيستولار</div>
+      <svg class="curtain-ecg" viewBox="0 0 360 54" aria-hidden="true">
+        <path class="curtain-trace" d="M 0,30 L 118,30 L 130,23 L 142,30 L 154,30 L 160,36 L 168,6 L 176,48 L 184,30 L 204,30 L 220,19 L 236,30 L 360,30" />
+      </svg>
+      <div class="curtain-kicker">MEDICINE × CODE × PRECISION DESIGN</div>
+    </div>
+  </div>
+  <canvas id="cinemaCanvas" class="cinema-canvas" aria-hidden="true"></canvas>
+  <div id="cursorAura" class="cursor-aura" aria-hidden="true"></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="drafting-grid" aria-hidden="true"></div>
 
@@ -136,11 +160,12 @@
         <a href="#identity" data-i18n="nav_identity">Identity</a>
         <a href="#flagship" data-i18n="nav_flagship">Flagship</a>
         <a href="#atelier" data-i18n="nav_atelier">Atelier</a>
-        <a href="#sketchbook" data-i18n="nav_sketchbook">Sketchbook</a>
+        <a href="#codex" data-i18n="nav_codex">Brand Codex</a>
         <a href="#connect" data-i18n="nav_connect">Connect</a>
       </nav>
 
       <div class="nav-actions">
+        <button id="replayCinemaBtn" class="btn-cinema-replay" type="button" title="Replay Cinematic Intro" aria-label="Replay Cinematic Intro">▶</button>
         <button id="langToggle" class="btn-lang" type="button" aria-label="Switch Language">عربي</button>
       </div>
     </div>
@@ -216,24 +241,40 @@
       <div class="container">
         <div class="metrics-bar">
           <div class="metric-item">
-            <div class="metric-val" dir="ltr">76+</div>
+            <div class="metric-val" dir="ltr" data-count="76" data-suffix="+">76+</div>
             <div class="metric-lbl" data-i18n="m_installs">Microsoft Store Installs</div>
           </div>
           <div class="metric-item">
-            <div class="metric-val teal" dir="ltr">42.2%</div>
+            <div class="metric-val teal" dir="ltr" data-count="42.2" data-decimals="1" data-suffix="%">42.2%</div>
             <div class="metric-lbl" data-i18n="m_conv">Store View-to-Install Rate</div>
           </div>
           <div class="metric-item">
-            <div class="metric-val copper" dir="ltr">5.0 ★</div>
+            <div class="metric-val copper" dir="ltr" data-count="5.0" data-decimals="1" data-suffix=" ★">5.0 ★</div>
             <div class="metric-lbl" data-i18n="m_rating">Verified Store Rating</div>
           </div>
           <div class="metric-item">
-            <div class="metric-val" dir="ltr">08</div>
+            <div class="metric-val" dir="ltr" data-count="8" data-pad="2">08</div>
             <div class="metric-lbl" data-i18n="m_systems">Shipped MedTech &amp; Code Systems</div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Kinetic Cinematic Filmstrip Marquee -->
+    <div class="cinema-marquee" dir="ltr" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SYSTOLAR × سيستولار</span><i class="mq-dot"></i>
+        <span>SYSTOLE + SYSTOLIC ARRAYS + ASTROLABE</span><i class="mq-dot"></i>
+        <span>طب × برمجة × فن</span><i class="mq-dot"></i>
+        <span>ECG-MASTER STUDIO v4.1 · 72 CLINICAL CASES</span><i class="mq-dot"></i>
+        <span>SYSTOLAR DISPLAY v2.0</span><i class="mq-dot"></i>
+        <span>SYSTOLAR × سيستولار</span><i class="mq-dot"></i>
+        <span>SYSTOLE + SYSTOLIC ARRAYS + ASTROLABE</span><i class="mq-dot"></i>
+        <span>طب × برمجة × فن</span><i class="mq-dot"></i>
+        <span>ECG-MASTER STUDIO v4.1 · 72 CLINICAL CASES</span><i class="mq-dot"></i>
+        <span>SYSTOLAR DISPLAY v2.0</span><i class="mq-dot"></i>
+      </div>
+    </div>
 
     <!-- Folio II: Full-Bleed Dark Identity & Interactive Bilingual Type Atelier -->
     <section id="identity" class="section section-dark identity-section">
@@ -317,38 +358,38 @@
           </p>
         </div>
 
-        <div class="flagship-card reveal">
+        <div class="flagship-card cinema-sheen-card reveal">
           <div class="flagship-bezel">
             <div class="bezel-chrome" dir="ltr">
               <div class="bezel-lights"><i></i><i></i><i></i></div>
-              <span class="bezel-label">ECG-MASTER STUDIO · 3D PHYSICS SUITE v3.5+</span>
+              <span class="bezel-label">ECG-MASTER STUDIO · 3D EP MAP SUITE v4.1</span>
               <span class="bezel-pill">100% OFFLINE</span>
             </div>
             <div class="flagship-media">
-              <img src="assets/ecg_master_screenshot.png" alt="ECG-Master Studio v3.5 Live Interface" />
+              <img src="assets/ecg_master_screenshot.png" alt="ECG-Master Studio v4.1 Live 3D EP Map Interface" />
             </div>
           </div>
           <div class="flagship-info">
             <div class="flagship-tabs" role="tablist" aria-label="ECG-Master Clinical Capabilities">
-              <button class="ftab active" type="button" role="tab" aria-selected="true" data-ftab="dipole" data-i18n="ftab_dipole">3D Dipole Physics</button>
-              <button class="ftab" type="button" role="tab" aria-selected="false" data-ftab="leads" data-i18n="ftab_leads">12-Lead Live Sync</button>
-              <button class="ftab" type="button" role="tab" aria-selected="false" data-ftab="cases" data-i18n="ftab_cases">48 Clinical Cases</button>
+              <button class="ftab active" type="button" role="tab" aria-selected="true" data-ftab="dipole" data-i18n="ftab_dipole">3D EP Map &amp; Dipole</button>
+              <button class="ftab" type="button" role="tab" aria-selected="false" data-ftab="leads" data-i18n="ftab_leads">Side-by-Side &amp; ICU</button>
+              <button class="ftab" type="button" role="tab" aria-selected="false" data-ftab="cases" data-i18n="ftab_cases">72 Clinical Cases</button>
             </div>
             <h3 id="flagshipTabTitle" data-i18n="flagship_box_title">Why Clinicians &amp; Students Use It</h3>
             <p id="flagshipTabBody" data-i18n="flagship_desc">
-              Instead of memorizing flat static ECG strips, ECG-Master renders a live rotating 3D heart dipole synchronized in real time with all 12 surface leads, 3-plane vectorcardiography, and dynamic pharmacological challenges.
+              Instead of memorizing flat static ECG strips, ECG-Master v4.1 renders a live rotating 3D heart dipole &amp; 5–105 ms EP activation map synchronized with all 12 leads, side-by-side differential compare, ICU ACLS simulation, and 72 clinical cases.
             </p>
             <div class="chip-grid" dir="ltr">
-              <span class="chip">3D Cardiac Dipole Engine</span>
-              <span class="chip">12-Lead + Rhythm II</span>
-              <span class="chip">48 Clinical Cases</span>
+              <span class="chip">3D EP Isochrone Map</span>
+              <span class="chip">72 Clinical Cases</span>
+              <span class="chip">Side-by-Side Compare</span>
+              <span class="chip">Emergency ICU / ACLS</span>
               <span class="chip">PDF &amp; PNG Export</span>
-              <span class="chip">Windows + Web PWA</span>
-              <span class="chip">Zero Ads • Offline</span>
+              <span class="chip">v4.1 • 100% Offline</span>
             </div>
             <div class="flagship-actions">
-              <a href="https://apps.microsoft.com/detail/9NFN8L4G6Q47" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="flagship_cta_store">Download on Microsoft Store</a>
-              <a href="#atelier" class="btn btn-outline" data-i18n="flagship_cta_more">View All Builds</a>
+              <a href="https://apps.microsoft.com/detail/9NFN8L4G6Q47" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic" data-i18n="flagship_cta_store">Download on Microsoft Store</a>
+              <a href="downloads/ECG-MasterStudio_4.1.0.0_Setup.exe" download class="btn btn-copper magnetic" data-i18n="flagship_cta_exe">Direct Installer (.exe v4.1)</a>
             </div>
           </div>
         </div>
@@ -375,8 +416,8 @@
           <article class="proj-card reveal" data-cat="medtech">
             <div class="proj-top"><span class="proj-num">01</span><span class="proj-tag teal">MEDTECH • FLAGSHIP</span></div>
             <h3>ECG-Master Studio</h3>
-            <p data-i18n="p_ecg">Flagship 3D cardiac dipole &amp; 12-lead simulator with 48 cases, EP isochrone mapping, and 76+ Store installs.</p>
-            <div class="proj-foot"><span class="proj-stack">C# / WebGL · Windows</span></div>
+            <p data-i18n="p_ecg">Flagship v4.1 3D cardiac dipole &amp; 12-lead simulator with 72 cases, EP isochrone map, side-by-side compare, and ICU ACLS mode.</p>
+            <div class="proj-foot"><span class="proj-stack">C# / WPF · Store &amp; Setup v4.1</span></div>
           </article>
 
           <article class="proj-card reveal" data-cat="study">
@@ -431,119 +472,183 @@
       </div>
     </section>
 
-    <!-- Folio V: Full-Bleed Dark Museum Gallery (The Sketchbook) -->
-    <section id="sketchbook" class="section section-dark museum-section">
+    <!-- Folio V: Full-Bleed Cinematic SYSTOLAR Brand Codex -->
+    <section id="codex" class="section section-dark codex-section">
       <div class="container">
         <div class="section-head reveal">
-          <div class="folio-kicker dark-kicker" data-i18n="art_kicker">FOLIO V — THE SKETCHBOOK EXHIBITION</div>
-          <h2 class="dark-h2" data-i18n="art_title">Visual Studies &amp; Original Art</h2>
-          <p class="section-sub dark-sub" data-i18n="art_sub">
-            Medicine trains precision of observation; painting trains depth, rhythm, and geometry. Click any framed plate to inspect full size.
+          <div class="folio-kicker dark-kicker" data-i18n="codex_kicker">FOLIO V — THE SYSTOLAR BRAND CODEX</div>
+          <h2 class="dark-h2" data-i18n="codex_title">Why SYSTOLAR? Architecture &amp; Visual Proof</h2>
+          <p class="section-sub dark-sub" data-i18n="codex_sub">
+            Every choice inside SYSTOLAR—from the coined name and +22° cardiac axis to the 60-tick astrolabe seal and dual calligraphy—follows one geometric logic.
           </p>
         </div>
 
-        <div class="gallery-grid museum-grid">
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="0" data-img="assets/art_01_blackhole.jpg" data-caption-en="Plate I — Accretion Horizon (Digital Oil on Dark Canvas)" data-caption-ar="اللوحة الأولى — أفق الثقب الأسود (دراسة رقمية في الضوء والجاذبية)">
+        <!-- 1. Coined Name Etymology Equation -->
+        <div class="etym-grid reveal">
+          <div class="etym-card">
+            <span class="mono-teal">01 · CARDIOLOGY</span>
+            <h3 dir="ltr">SYST<span class="cu">OLE</span></h3>
+            <p data-i18n="etym1_p">Ventricular contraction—the mechanical surge along the +22° depolarization axis that drives human life.</p>
+          </div>
+          <div class="etym-card">
+            <span class="mono-teal">02 · SILICON COMPUTE</span>
+            <h3 dir="ltr">SYST<span class="cu">OLIC</span> ARRAYS</h3>
+            <p data-i18n="etym2_p">Parallel hardware nodes pulsing in lockstep—the core mathematics powering real-time 3D cardiac simulation and AI.</p>
+          </div>
+          <div class="etym-card">
+            <span class="mono-teal">03 · HOROLOGICAL CRAFT</span>
+            <h3 dir="ltr">SOL<span class="cu">AR</span> ASTROLABE</h3>
+            <p data-i18n="etym3_p">Classical brass astrolabes and Renaissance anatomical codices—precision instrumentation translated into software.</p>
+          </div>
+        </div>
+        <div class="equation-bar reveal" dir="ltr">
+          <span>SYSTOLE (Heartbeat)</span>
+          <span class="eq-op">×</span>
+          <span>SYSTOLIC (Parallel Engine)</span>
+          <span class="eq-op">×</span>
+          <span>SOLAR (Astrolabe Compass)</span>
+          <span class="eq-op">=</span>
+          <span class="eq-result">SYSTOLAR · سيستولار</span>
+        </div>
+
+        <!-- 2. Interactive Astrolabe Valve Dissector -->
+        <div class="dissector-stage cinema-sheen-card reveal">
+          <div class="dissector-visual">
+            <div class="dissector-orbit-ring" id="dissectorRing" aria-hidden="true"></div>
+            <img src="assets/systolar_seal_dark.svg" alt="SYSTOLAR Astrolabe Valve Blueprint" class="dissector-seal" />
+            <span class="mono-dim" dir="ltr">FIG 1.1 · INTERACTIVE ANATOMY DISSECTOR</span>
+          </div>
+          <div class="dissector-panel">
+            <div class="dissector-tabs" role="tablist" aria-label="Logo Anatomy Layers">
+              <button class="dtab active" type="button" data-part="halo" data-i18n="dtab_halo">60-Tick Halo</button>
+              <button class="dtab" type="button" data-part="blades" data-i18n="dtab_blades">Mitral Aperture</button>
+              <button class="dtab" type="button" data-part="dipole" data-i18n="dtab_dipole">+22° Dipole</button>
+              <button class="dtab" type="button" data-part="script" data-i18n="dtab_script">Dual Calligraphy</button>
+            </div>
+            <span class="mono-teal" id="dissectorTag">LAYER I · HOROLOGICAL BEZEL</span>
+            <h3 id="dissectorTitle" data-i18n="dpart_halo_t">60-Tick Astrolabe Halo &amp; ECG Triad Nodes</h3>
+            <p id="dissectorDesc" data-i18n="dpart_halo_d">
+              Sixty temporal divisions echo classical brass astrolabes and precision chronograph dials, anchored at 120° triad vertices by luminous Physiology Teal telemetry leads.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3. Archival Pigment Vault (Click to Copy Hex) -->
+        <div class="pigment-vault reveal">
+          <button class="pigment-card" type="button" data-hex="#102138">
+            <span class="pigment-swatch" style="background:#102138;border-color:rgba(242,196,146,0.5)"></span>
+            <div class="pigment-meta">
+              <strong data-i18n="pig1_t">Deep Ink Navy</strong>
+              <code>#102138</code>
+              <span data-i18n="pig1_d">Authority &amp; Nocturnal Canvas</span>
+            </div>
+          </button>
+          <button class="pigment-card" type="button" data-hex="#F6F2E9">
+            <span class="pigment-swatch" style="background:#F6F2E9"></span>
+            <div class="pigment-meta">
+              <strong data-i18n="pig2_t">Archival Cream</strong>
+              <code>#F6F2E9</code>
+              <span data-i18n="pig2_d">Renaissance Parchment Ground</span>
+            </div>
+          </button>
+          <button class="pigment-card" type="button" data-hex="#B86B35">
+            <span class="pigment-swatch" style="background:#B86B35"></span>
+            <div class="pigment-meta">
+              <strong data-i18n="pig3_t">Burnished Copper</strong>
+              <code>#B86B35</code>
+              <span data-i18n="pig3_d">Brass Instruments &amp; Craft</span>
+            </div>
+          </button>
+          <button class="pigment-card" type="button" data-hex="#0E7490">
+            <span class="pigment-swatch" style="background:#0E7490"></span>
+            <div class="pigment-meta">
+              <strong data-i18n="pig4_t">Physiology Teal</strong>
+              <code>#0E7490</code>
+              <span data-i18n="pig4_d">Live Bioelectric Vector</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- 4. Official Brand Visual Plates (6 Plates -> Lightbox) -->
+        <div class="codex-plates-head reveal">
+          <span class="mono-teal" data-i18n="brand_plates_k">OFFICIAL BRAND PLATES · TAP ANY PLATE TO INSPECT</span>
+        </div>
+        <div class="gallery-grid codex-grid">
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="0" data-img="assets/hero_davinci_heart.jpg" data-caption-en="Brand Plate I — Modern Da Vinci Cardiac Codex (+22° Electrical Dipole Axis)" data-caption-ar="اللوحة الأولى — مخطوطة القلب التشريحية ومحور الاستقطاب +22°">
             <div class="art-frame">
-              <img src="assets/art_01_blackhole.jpg" alt="Accretion Horizon Black Hole Painting" />
+              <img src="assets/hero_davinci_heart.jpg" alt="Modern Da Vinci Anatomical Heart Codex" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE I · ASTROPHYSICS</span>
+                <span class="mono-teal">PLATE I · ANATOMY CODEX</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art1_t">Accretion Horizon</h4>
+              <h4 data-i18n="bp1_t">Modern Da Vinci Heart Codex</h4>
             </figcaption>
           </figure>
 
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="1" data-img="assets/art_02_lattice_chamber.jpg" data-caption-en="Plate II — Islamic Lattice Chamber (Architectural Mashrabiya Geometry)" data-caption-ar="اللوحة الثانية — غرفة المشربية الهندسية (عمارة وزخرفة إسلامية)">
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="1" data-img="assets/avatar_1080x1080.png" data-caption-en="Brand Plate II — Sculpted Astrolabe Valve Emblem (Canonical Brand Mark)" data-caption-ar="اللوحة الثانية — شعار الأسطرلاب القلبي ثلاثي الشفرات">
             <div class="art-frame">
-              <img src="assets/art_02_lattice_chamber.jpg" alt="Islamic Lattice Chamber Artwork" />
+              <img src="assets/avatar_1080x1080.png" alt="SYSTOLAR Sculpted Astrolabe Valve Seal" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE II · ARCHITECTURE</span>
+                <span class="mono-teal">PLATE II · MASTER SEAL</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art2_t">Islamic Lattice Chamber</h4>
+              <h4 data-i18n="bp2_t">Astrolabe Valve Emblem</h4>
             </figcaption>
           </figure>
 
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="2" data-img="assets/art_03_islamic_star.jpg" data-caption-en="Plate III — Twelve-Point Geometric Star (Cobalt &amp; Emerald Tessellation)" data-caption-ar="اللوحة الثالثة — النجمة الهندسية الاثني عشرية (تراصف لوني بالزمرد واللازورد)">
-            <div class="art-frame">
-              <img src="assets/art_03_islamic_star.jpg" alt="Twelve-Point Geometric Star Painting" />
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="2" data-img="assets/brand_showcase_banner.png" data-caption-en="Brand Plate III — Bilingual Identity Lockup (Qalam-Gothic &amp; Parallel Fatimid)" data-caption-ar="اللوحة الثالثة — الهوية الثنائية (الخط القوطي والكوفي الفاطمي المتوازي)">
+            <div class="art-frame fit-contain">
+              <img src="assets/brand_showcase_banner.png" alt="SYSTOLAR Bilingual Showcase Banner" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE III · TESSELLATION</span>
+                <span class="mono-teal">PLATE III · DUAL IDENTITY</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art3_t">Twelve-Point Geometric Star</h4>
+              <h4 data-i18n="bp3_t">Bilingual Master Lockup</h4>
             </figcaption>
           </figure>
 
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="3" data-img="assets/art_04_stained_glass_bloom.jpg" data-caption-en="Plate IV — Emerald Stained-Glass Rosette (Fourfold Botanical Leadwork)" data-caption-ar="اللوحة الرابعة — وردية الزجاج المعشّق الزمردية (زخرفة نباتية متناظرة)">
-            <div class="art-frame">
-              <img src="assets/art_04_stained_glass_bloom.jpg" alt="Emerald Stained-Glass Rosette Painting" />
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="3" data-img="assets/Systolar_Type_Specimen.png" data-caption-en="Brand Plate IV — Systolar Display v2.0 OpenType &amp; Arabic Type Specimen" data-caption-ar="اللوحة الرابعة — عينة خط سيستولار المبتكر v2.0">
+            <div class="art-frame fit-contain">
+              <img src="assets/Systolar_Type_Specimen.png" alt="Systolar Display v2.0 Type Specimen" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE IV · STAINED GLASS</span>
+                <span class="mono-teal">PLATE IV · TYPE SPECIMEN</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art4_t">Emerald Stained-Glass Rosette</h4>
+              <h4 data-i18n="bp4_t">Systolar Display v2.0 Sheet</h4>
             </figcaption>
           </figure>
 
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="4" data-img="assets/art_05_radial_ink_mandala.jpg" data-caption-en="Plate V — Radial Ink Mandala (Intricate Line Architecture &amp; Subdivision)" data-caption-ar="اللوحة الخامسة — ماندالا الخطوط الشعاعية (رسم حبر هندسي دقيق)">
-            <div class="art-frame">
-              <img src="assets/art_05_radial_ink_mandala.jpg" alt="Radial Ink Mandala Line Study" />
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="4" data-img="assets/ecg_master_screenshot.png" data-caption-en="Brand Plate V — ECG-Master Studio v4.1 (3D EP Isochrone Map &amp; 12-Lead Engine)" data-caption-ar="اللوحة الخامسة — محاكي ECG-Master Studio v4.1 وخريطة الـ 3D EP">
+            <div class="art-frame fit-contain">
+              <img src="assets/ecg_master_screenshot.png" alt="ECG-Master Studio v4.1 Screenshot" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE V · INK LINEWORK</span>
+                <span class="mono-teal">PLATE V · FLAGSHIP v4.1</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art5_t">Radial Ink Mandala</h4>
+              <h4 data-i18n="bp5_t">ECG-Master v4.1 3D Engine</h4>
             </figcaption>
           </figure>
 
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="5" data-img="assets/art_06_violet_hex_mandala.jpg" data-caption-en="Plate VI — Amethyst Hexagonal Mandala (Chromatic Sixfold Petals)" data-caption-ar="اللوحة السادسة — السداسية البنفسجية (ماندالا لونية بست بتلات)">
-            <div class="art-frame">
-              <img src="assets/art_06_violet_hex_mandala.jpg" alt="Amethyst Hexagonal Mandala Painting" />
+          <figure class="art-card museum-plate reveal" tabindex="0" data-index="5" data-img="assets/systolar_bilingual_light.svg" data-caption-en="Brand Plate VI — Archival Parchment Signature &amp; Ruq'ah Copper Diacritics" data-caption-ar="اللوحة السادسة — القفل الأرشيفي الفاتح وشرطة الرقعة النحاسية">
+            <div class="art-frame fit-contain light-plate-bg">
+              <img src="assets/systolar_bilingual_light.svg" alt="SYSTOLAR Archival Light Lockup" />
             </div>
             <figcaption class="brass-plaque">
               <div class="plaque-top">
-                <span class="mono-teal">PLATE VI · CHROMATIC HEX</span>
+                <span class="mono-teal">PLATE VI · ARCHIVAL SEAL</span>
                 <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
               </div>
-              <h4 data-i18n="art6_t">Amethyst Hexagonal Mandala</h4>
-            </figcaption>
-          </figure>
-
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="6" data-img="assets/art_07_lotus_octagon.jpg" data-caption-en="Plate VII — Octagonal Lotus Study (Sky &amp; Sand Radial Symmetry)" data-caption-ar="اللوحة السابعة — اللوتس المثمّن (تناظر ثماني مع خلفية سماوية دافئة)">
-            <div class="art-frame">
-              <img src="assets/art_07_lotus_octagon.jpg" alt="Octagonal Lotus Study Painting" />
-            </div>
-            <figcaption class="brass-plaque">
-              <div class="plaque-top">
-                <span class="mono-teal">PLATE VII · OCTAGONAL LOTUS</span>
-                <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
-              </div>
-              <h4 data-i18n="art7_t">Octagonal Lotus Study</h4>
-            </figcaption>
-          </figure>
-
-          <figure class="art-card museum-plate reveal" tabindex="0" data-index="7" data-img="assets/art_08_nocturne_monogram.jpg" data-caption-en="Plate VIII — Nocturne Ribbon Monogram (Minimalist Brush &amp; Emblem Study)" data-caption-ar="اللوحة الثامنة — دراسة المونوغرام الليلية (تدرج بنفسجي داكن)">
-            <div class="art-frame">
-              <img src="assets/art_08_nocturne_monogram.jpg" alt="Nocturne Ribbon Monogram Study" />
-            </div>
-            <figcaption class="brass-plaque">
-              <div class="plaque-top">
-                <span class="mono-teal">PLATE VIII · NOCTURNE STUDY</span>
-                <span class="inspect-pill" data-i18n="inspect_plate">Inspect Plate ↗</span>
-              </div>
-              <h4 data-i18n="art8_t">Nocturne Ribbon Monogram</h4>
+              <h4 data-i18n="bp6_t">Parchment Master Lockup</h4>
             </figcaption>
           </figure>
         </div>
@@ -610,7 +715,7 @@
   <!-- Keyboard-Navigable Museum Lightbox Modal -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork Exhibition Viewer" hidden>
     <div class="lightbox-topbar" dir="ltr">
-      <span id="lightboxCounter" class="lightbox-counter">01 / 08</span>
+      <span id="lightboxCounter" class="lightbox-counter">01 / 06</span>
       <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close">×</button>
     </div>
     <div class="lightbox-stage">

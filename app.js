@@ -3,7 +3,7 @@ const TRANSLATIONS = {
     nav_identity: "Identity",
     nav_flagship: "Flagship",
     nav_atelier: "Atelier",
-    nav_sketchbook: "Sketchbook",
+    nav_codex: "Brand Codex",
     nav_connect: "Connect",
     hero_kicker: "FOLIO I — MEDICINE × CODE × ART",
     hero_name_first: "Mostafa",
@@ -31,15 +31,15 @@ const TRANSLATIONS = {
     flagship_kicker: "FOLIO III — FLAGSHIP APPLICATION",
     flagship_title: "ECG-Master Studio",
     flagship_sub:
-      "Interactive 3D Cardiac Dipole & 12-Lead Electrophysiology Simulator — built to turn abstract ECG vectors into living visual intuition.",
-    ftab_dipole: "3D Dipole Physics",
-    ftab_leads: "12-Lead Live Sync",
-    ftab_cases: "48 Clinical Cases",
+      "Interactive 3D Cardiac Dipole, EP Isochrone Map & 12-Lead Simulator — built to turn abstract ECG vectors into living visual intuition.",
+    ftab_dipole: "3D EP Map & Dipole",
+    ftab_leads: "Side-by-Side & ICU",
+    ftab_cases: "72 Clinical Cases",
     flagship_box_title: "Why Clinicians & Students Use It",
     flagship_desc:
-      "Instead of memorizing flat static ECG strips, ECG-Master renders a live rotating 3D heart dipole synchronized in real time with all 12 surface leads, 3-plane vectorcardiography, and dynamic pharmacological challenges.",
+      "Instead of memorizing flat static ECG strips, ECG-Master v4.1 renders a live rotating 3D heart dipole & 5–105 ms EP activation map synchronized with all 12 leads, side-by-side differential compare, ICU ACLS simulation, and 72 clinical cases.",
     flagship_cta_store: "Download on Microsoft Store",
-    flagship_cta_more: "View All Builds",
+    flagship_cta_exe: "Direct Installer (.exe v4.1)",
     atelier_kicker: "FOLIO IV — THE SOFTWARE ATELIER",
     atelier_title: "Built Systems & Engineering Works",
     flt_all: "All (8)",
@@ -47,7 +47,7 @@ const TRANSLATIONS = {
     flt_study: "Study Systems",
     flt_eng: "Engineering",
     p_ecg:
-      "Flagship 3D cardiac dipole & 12-lead simulator with 48 cases, EP isochrone mapping, and 76+ Store installs.",
+      "Flagship v4.1 3D cardiac dipole & 12-lead simulator with 72 cases, EP isochrone map, side-by-side compare, and ICU ACLS mode.",
     p_resp:
       'Confidence-calibrated spaced-repetition medical exam engine exposing "lucky guesses" vs true mastery across 6 medical subjects.',
     p_cvs:
@@ -62,19 +62,36 @@ const TRANSLATIONS = {
       "Interactive tactical pattern breakdown and post-game performance explorer.",
     p_habit:
       "Private offline Atomic Habits scoring & 1% compounding progress tracker paired with printable A4 cards.",
-    art_kicker: "FOLIO V — THE SKETCHBOOK EXHIBITION",
-    art_title: "Visual Studies & Original Art",
-    art_sub:
-      "Medicine trains precision of observation; painting trains depth, rhythm, and geometry. Click any framed plate to inspect full size.",
+    codex_kicker: "FOLIO V — THE SYSTOLAR BRAND CODEX",
+    codex_title: "Why SYSTOLAR? Architecture & Visual Proof",
+    codex_sub:
+      "Every choice inside SYSTOLAR—from the coined name and +22° cardiac axis to the 60-tick astrolabe seal and dual calligraphy—follows one geometric logic.",
+    etym1_p:
+      "Ventricular contraction—the mechanical surge along the +22° depolarization axis that drives human life.",
+    etym2_p:
+      "Parallel hardware nodes pulsing in lockstep—the core mathematics powering real-time 3D cardiac simulation and AI.",
+    etym3_p:
+      "Classical brass astrolabes and Renaissance anatomical codices—precision instrumentation translated into software.",
+    dtab_halo: "60-Tick Halo",
+    dtab_blades: "Mitral Aperture",
+    dtab_dipole: "+22° Dipole",
+    dtab_script: "Dual Calligraphy",
+    pig1_t: "Deep Ink Navy",
+    pig1_d: "Authority & Nocturnal Canvas",
+    pig2_t: "Archival Cream",
+    pig2_d: "Renaissance Parchment Ground",
+    pig3_t: "Burnished Copper",
+    pig3_d: "Brass Instruments & Craft",
+    pig4_t: "Physiology Teal",
+    pig4_d: "Live Bioelectric Vector",
+    brand_plates_k: "OFFICIAL BRAND PLATES · TAP ANY PLATE TO INSPECT",
     inspect_plate: "Inspect Plate ↗",
-    art1_t: "Accretion Horizon",
-    art2_t: "Islamic Lattice Chamber",
-    art3_t: "Twelve-Point Geometric Star",
-    art4_t: "Emerald Stained-Glass Rosette",
-    art5_t: "Radial Ink Mandala",
-    art6_t: "Amethyst Hexagonal Mandala",
-    art7_t: "Octagonal Lotus Study",
-    art8_t: "Nocturne Ribbon Monogram",
+    bp1_t: "Modern Da Vinci Heart Codex",
+    bp2_t: "Astrolabe Valve Emblem",
+    bp3_t: "Bilingual Master Lockup",
+    bp4_t: "Systolar Display v2.0 Sheet",
+    bp5_t: "ECG-Master v4.1 3D Engine",
+    bp6_t: "Parchment Master Lockup",
     man_kicker: "FOLIO VI — MANIFESTO",
     man_title: "Why Faceless Craft?",
     man_p1:
@@ -91,7 +108,7 @@ const TRANSLATIONS = {
     nav_identity: "الهوية",
     nav_flagship: "التطبيق الرئيسي",
     nav_atelier: "المشاريع",
-    nav_sketchbook: "المعرض الفني",
+    nav_codex: "قصة الهوية",
     nav_connect: "التواصل",
     hero_kicker: "اللوحة الأولى — طب × برمجة × فن",
     hero_name_first: "مصطفى",
@@ -119,15 +136,15 @@ const TRANSLATIONS = {
     flagship_kicker: "اللوحة الثالثة — المشروع الرئيسي",
     flagship_title: "ECG-Master Studio",
     flagship_sub:
-      "محاكي تفاعلي ثلاثي الأبعاد لثنائي القطب القلبي وتخطيط القلب 12-Lead — لتحويل المتجهات الصعبة إلى حدس بصري حي.",
-    ftab_dipole: "ثنائي القطب 3D",
-    ftab_leads: "تزامن 12 مسرى",
-    ftab_cases: "48 حالة إكلينيكية",
+      "محاكي تفاعلي ثلاثي الأبعاد لثنائي القطب القلبي وخريطة الـ EP وتخطيط 12-Lead — لتحويل المتجهات الصعبة إلى حدس بصري حي.",
+    ftab_dipole: "خريطة 3D EP وثنائي القطب",
+    ftab_leads: "مقارنة الحالات والطوارئ",
+    ftab_cases: "72 حالة إكلينيكية",
     flagship_box_title: "ليه الأطباء والطلبة بيعتمدوا عليه؟",
     flagship_desc:
-      "بدل حفظ ورق رسم القلب الجامد، التطبيق بيرسم قلب 3D حي متزامن لحظياً مع كل الـ 12 مسرى ومتجهات القلب في الـ 3 مستويات وتحديات الأدوية الإكلينيكية.",
+      "بدل حفظ ورق رسم القلب الجامد، الإصدار 4.1 بيرسم قلب 3D حي بخريطة تنشيط 5–105ms متزامن مع الـ 12 مسرى، وشاشة مقارنة جنبًا إلى جنب، ومحاكاة إنعاش الطوارئ ACLS عبر 72 حالة إكلينيكية.",
     flagship_cta_store: "تحميل من Microsoft Store",
-    flagship_cta_more: "تصفح كل المشاريع",
+    flagship_cta_exe: "تحميل مباشر للويندوز (.exe v4.1)",
     atelier_kicker: "اللوحة الرابعة — أتيليه البرمجيات",
     atelier_title: "الأدوات والأنظمة البرمجية",
     flt_all: "الكل (8)",
@@ -135,7 +152,7 @@ const TRANSLATIONS = {
     flt_study: "أنظمة مذاكرة",
     flt_eng: "هندسة وأدوات",
     p_ecg:
-      "المشروع الرائد: محاكي قلب 3D و12-Lead مع 48 حالة إكلينيكية وأكثر من 76 تحميل على المتجر.",
+      "المشروع الرائد v4.1: محاكي قلب 3D وخريطة EP ومقارنة تفريقية وإنعاش ACLS عبر 72 حالة إكلينيكية.",
     p_resp:
       "محرك مذاكرة وتكرار متباعد يقيس الثقة الحقيقية ويكشف التخمين المحظوظ عبر 6 مواد طبية.",
     p_cvs:
@@ -147,19 +164,36 @@ const TRANSLATIONS = {
     p_chess: "أداة تحليل أنماط الشطرنج التكتيكية ومراجعة الأخطاء بعد المباريات.",
     p_habit:
       "متتبع عادات أوفلاين بنظام Atomic Habits مع بطاقات طباعة A4 لتثبيت الإنجاز اليومي.",
-    art_kicker: "اللوحة الخامسة — المعرض الفني",
-    art_title: "دراسات بصرية ولوحات أصلية",
-    art_sub:
-      "الطب يُعلّم دقة الملاحظة، والرسم يُعلّم العمق والإيقاع والهندسة. اضغط على أي لوحة للتكبير والتنقل.",
+    codex_kicker: "اللوحة الخامسة — كوديكس هوية سيستولار",
+    codex_title: "ليه اخترنا SYSTOLAR؟ قصة الاسم والشعار والألوان",
+    codex_sub:
+      "كل تفصيلة في سيستولار — من نحت الاسم ومحور القلب +22° إلى الأسطرلاب ذي الـ 60 شرطة والخط الثنائي — مبنية على منطق هندسي وعلمي واحد.",
+    etym1_p:
+      "طور الانقباض البطيني (Systole) — اندفاع الكهرباء والدم على محور +22° الذي يبعث النبض في الجسد.",
+    etym2_p:
+      "معمارية الحوسبة المتوازية (Systolic Arrays) — عقد معالجة تنبض بتزامن تام لتشغيل المحاكيات والذكاء البصري.",
+    etym3_p:
+      "الأسطرلاب النحاسي الكلاسيكي ومخطوطات التشريح — دقة الآلات الفلكية والطبية مترجمة إلى تصميم برمجي.",
+    dtab_halo: "إطار الـ 60 شرطة",
+    dtab_blades: "الصمام ثلاثي الشفرات",
+    dtab_dipole: "متجه القلب +22°",
+    dtab_script: "الخط العربي واللاتيني",
+    pig1_t: "كحلي الحبر العميق",
+    pig1_d: "هيبة المختبر واللوحات الليلية",
+    pig2_t: "ورق أرشيفي عتيق",
+    pig2_d: "خلفية المخطوطات الطبية",
+    pig3_t: "النحاس المصقول",
+    pig3_d: "آلات الأسطرلاب وشرطة الرقعة",
+    pig4_t: "فيروز الفسيولوجيا",
+    pig4_d: "نبض الكهرباء الحيوي",
+    brand_plates_k: "اللوحات البصرية الرسمية للبراند · اضغط للتكبير",
     inspect_plate: "تأمل اللوحة ↗",
-    art1_t: "أفق الثقب الأسود",
-    art2_t: "غرفة المشربية الهندسية",
-    art3_t: "النجمة الهندسية الاثني عشرية",
-    art4_t: "وردية الزجاج المعشّق",
-    art5_t: "ماندالا الخطوط الشعاعية",
-    art6_t: "السداسية البنفسجية",
-    art7_t: "اللوتس المثمّن",
-    art8_t: "دراسة المونوغرام الليلية",
+    bp1_t: "مخطوطة القلب التشريحية",
+    bp2_t: "شعار الأسطرلاب القلبي",
+    bp3_t: "القفل الثنائي للعلامة",
+    bp4_t: "لوحة عينة خط سيستولار v2.0",
+    bp5_t: "محاكي ECG-Master v4.1",
+    bp6_t: "الختم الأرشيفي الفاتح",
     man_kicker: "اللوحة السادسة — الفلسفة",
     man_title: "لماذا البراند بدون ظهور بالوجه؟",
     man_p1:
@@ -177,39 +211,103 @@ const TRANSLATIONS = {
 const FLAGSHIP_TABS = {
   dipole: {
     en: {
-      title: "Live 3D Myocardial Dipole Electrodynamics",
-      body: "Instead of memorizing flat static ECG strips, ECG-Master renders a live rotating 3D heart dipole synchronized in real time with all 12 surface leads, 3-plane vectorcardiography, and dynamic pharmacological challenges.",
+      title: "Live 3D Myocardial Dipole & 5–105 ms EP Isochrone Map",
+      body: "Instead of memorizing flat static ECG strips, ECG-Master v4.1 renders a rotating 3D heart dipole with 5–105 ms EP activation isochrones, Purkinje impulse beads, culprit coronary arteries (LAD/LCx/RCA), and 3-plane vectorcardiography.",
     },
     ar: {
-      title: "محاكاة حية لثنائي القطب القلبي ثلاثي الأبعاد",
-      body: "بدل حفظ ورق رسم القلب الجامد، التطبيق بيرسم قلب 3D حي متزامن لحظياً مع كل الـ 12 مسرى ومتجهات القلب في الـ 3 مستويات وتحديات الأدوية الإكلينيكية.",
+      title: "قلب ثلاثي الأبعاد بخريطة التنشيط الزمني EP 5–105ms",
+      body: "بدل حفظ ورق رسم القلب الجامد، الإصدار 4.1 بيعرض قلب 3D بخريطة تساوي الزمن الكهربائي وخطوط كنتور 15ms وحبيبات النبض والشرايين التاجية المسؤولة عن الجلطة في الزمن الحقيقي.",
     },
   },
   leads: {
     en: {
-      title: "Synchronized 12-Lead Surface Telemetry & VCG",
-      body: "Inspect limb leads (I, II, III, aVR, aVL, aVF) and precordial leads (V1–V6) updating frame-by-frame alongside Frontal, Horizontal, and Sagittal vector loops—with instant high-DPI PNG & clinical PDF export.",
+      title: "Side-by-Side Differential Compare & Emergency ICU ACLS",
+      body: "Compare Case A vs Case B side-by-side with Look-Alike Mimic auto-pairing and live delta metrics—plus a 4-channel ICU Monitor with CPR, Defib 200J, Adenosine AV pause, and TCP pacing.",
     },
     ar: {
-      title: "تزامن لحظي لكل الـ 12 مسرى ومستويات الـ VCG",
-      body: "شاهد مساري الأطراف (I, II, III, aVR, aVL, aVF) والمساري الصدرية (V1–V6) وهي تتشكل لحظياً مع حلقات المتجه القلبي في المستويات الثلاثة، مع إمكانية تصدير تقارير PNG و PDF عالية الدقة.",
+      title: "مقارنة الحالات جنبًا إلى جنب ومحاكاة إنعاش الطوارئ ICU",
+      body: "قارن أي حالتين متشابهتين جنبًا إلى جنب مع كشف التشخيص التفريقي المشابه، وجرب غرفة الإنعاش بأربع قنوات مراقبة مع الصدمات الكهربائية والأدينوزين وجهاز تنظيم الضربات.",
     },
   },
   cases: {
     en: {
-      title: "48 High-Yield Clinical & Arrhythmia Scenarios",
-      body: "From Acute Anterior STEMI and Hyperkalemia to Wolff-Parkinson-White, Brugada Syndrome, and AV Blocks—explore guided diagnostic reasoning, isochrone activation maps, and interactive OSCE drills 100% offline.",
+      title: "72 Verified Clinical Scenarios, 10-Station OSCE & PDF Export",
+      body: "From De Winter, Wellens A/B, Sgarbossa, Aslanger, and STEMI/OMI territories to Hyperkalemia, Brugada, Torsades, and Pacemaker failures—with animated textbook callouts and vector PDF exports.",
     },
     ar: {
-      title: "مكتبة تضم 48 حالة إكلينيكية واضطراب نبض",
-      body: "من جلطات الشرايين التاجية الحادة وارتفاع البوتاسيوم إلى متلازمة WPW وبروجادا ودرجات إحصار القلب — مع خرائط التنشيط الكهربائي وتدريبات OSCE تعمل بالكامل بدون إنترنت.",
+      title: "72 حالة إكلينيكية موثّقة واختبار OSCE وتصدير PDF",
+      body: "من De Winter وWellens وSgarbossa وAslanger واحتشاء البطين الأيمن إلى اختلال البوتاسيوم وبروجادا وأعطال منظم النبض — مع شروحات مصوّرة وتصدير تقارير PDF وPNG.",
+    },
+  },
+};
+
+const DISSECTOR_PARTS = {
+  halo: {
+    en: {
+      tag: "LAYER I · HOROLOGICAL BEZEL",
+      title: "60-Tick Astrolabe Halo & ECG Triad Nodes",
+      desc: "Sixty temporal divisions echo classical brass astrolabes and precision chronograph dials, anchored at 120° triad vertices by luminous Physiology Teal telemetry leads.",
+    },
+    ar: {
+      tag: "الطبقة الأولى · الإطار الفلكي",
+      title: "هالة الـ 60 شرطة وثلاثي أقطاب ECG",
+      desc: "ستون شرطة زمنية مستوحاة من الأسطرلاب النحاسي والساعات الطبية الدقيقة، تتوزع عليها ثلاث نقاط فيروزية بزاوية 120° تمثل مثلث أقطاب تخطيط القلب.",
+    },
+  },
+  blades: {
+    en: {
+      tag: "LAYER II · BIOMECHANICAL CORE",
+      title: "Three-Blade Mitral & Aperture Shutter",
+      desc: "Three burnished copper blades interlock simultaneously as a biological cardiac valve leaflet system and an optical camera/lens diaphragm.",
+    },
+    ar: {
+      tag: "الطبقة الثانية · القلب الميكانيكي",
+      title: "الصمام ثلاثي الشفرات وعدسة البصريات",
+      desc: "ثلاث شفرات من النحاس المصقول تتشابك لتمثل في وقت واحد وريقات الصمام القلبي الثلاثي وحدقة العدسة البصرية للمعمل.",
+    },
+  },
+  dipole: {
+    en: {
+      tag: "LAYER III · BIOELECTRIC AXIS",
+      title: "+22° Ventricular Depolarization Dipole Crystal",
+      desc: "A dual-faceted Physiology Teal diamond tilted at +22°—honoring normal cardiac electrical axis—anchors the center of the valve and replaces dots across the Arabic script.",
+    },
+    ar: {
+      tag: "الطبقة الثالثة · المحور الكهربائي",
+      title: "ألماسة ثنائي القطب القلبي بزاوية +22°",
+      desc: "منشور فيروزي مائل بزاوية +22° يطابق محور زوال الاستقطاب الطبيعي للقلب، ويمتد شكلها الألماسي ليكون النقطة الوحيدة في الخط العربي المبتكر.",
+    },
+  },
+  script: {
+    en: {
+      tag: "LAYER IV · BILINGUAL CALLIGRAPHY",
+      title: "Qalam-Gothic Didone & Parallel Fatimid لا",
+      desc: "Latin uppercase with diamond-apex 'A' locks symmetrically alongside smooth Fatimid Arabic defined by strictly parallel vertical لا columns and copper Ruq'ah double-dot strokes.",
+    },
+    ar: {
+      tag: "الطبقة الرابعة · هندسة الخط الثنائي",
+      title: "خط Didone اللاتيني وحرف (لا) الفاطمي المتوازي",
+      desc: "توازن بصري تام بين الحرف اللاتيني المنحوت والخط العربي بعمودي (لا) المتوازيين تمامًا مع الواو المفرّغة وشرطة الرقعة النحاسية للنقطتين.",
     },
   },
 };
 
 let currentLang = "en";
 let activeFlagshipTab = "dipole";
+let activeDissectorPart = "halo";
 let userEditedTester = false;
+
+function updateDissectorContent() {
+  const tagEl = document.getElementById("dissectorTag");
+  const titleEl = document.getElementById("dissectorTitle");
+  const descEl = document.getElementById("dissectorDesc");
+  const data = DISSECTOR_PARTS[activeDissectorPart]?.[currentLang];
+  if (data && tagEl && titleEl && descEl) {
+    tagEl.textContent = data.tag;
+    titleEl.textContent = data.title;
+    descEl.textContent = data.desc;
+  }
+}
 
 function hasArabic(text) {
   return /[\u0600-\u06FF]/.test(text);
@@ -237,6 +335,7 @@ function setLanguage(lang) {
     }
   });
   updateFlagshipTabContent();
+  updateDissectorContent();
   const toggleBtn = document.getElementById("langToggle");
   if (toggleBtn) {
     toggleBtn.textContent = currentLang === "ar" ? "EN" : "عربي";
@@ -687,13 +786,91 @@ document.addEventListener("DOMContentLoaded", () => {
     updateScrollUI();
   }
 
-  // Interactive Kinetic Astrolabe Pulse Surge (synced with live ECG Canvas!)
+  // Interactive Kinetic Astrolabe Pulse Surge (synced with live ECG Canvas + Cinema Particles!)
   const navTrigger = document.getElementById("navValveTrigger");
   const heroTrigger = document.getElementById("heroValveTrigger");
   const ecgSurgeBtn = document.getElementById("ecgSurgeBtn");
   let surgeTimer = null;
 
-  function triggerCardiacSurge() {
+  // Ambient 60fps Cinema Canvas + Astrolabe Shockwave Engine
+  const cinemaApi = (() => {
+    const c = document.getElementById("cinemaCanvas");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!c || reduced) return { shockwave: () => {} };
+    const cctx = c.getContext("2d");
+    let cw = window.innerWidth;
+    let ch = window.innerHeight;
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const pts = Array.from({ length: 34 }, () => ({
+      x: Math.random() * cw,
+      y: Math.random() * ch,
+      vx: (Math.random() - 0.5) * 0.36,
+      vy: (Math.random() - 0.5) * 0.36,
+      r: 1.1 + Math.random() * 1.8,
+      teal: Math.random() > 0.45,
+    }));
+    const waves = [];
+
+    const resizeC = () => {
+      cw = window.innerWidth;
+      ch = window.innerHeight;
+      c.width = Math.round(cw * dpr);
+      c.height = Math.round(ch * dpr);
+      cctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resizeC();
+    window.addEventListener("resize", resizeC);
+
+    function frame() {
+      cctx.clearRect(0, 0, cw, ch);
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i];
+        p.x = (p.x + p.vx + cw) % cw;
+        p.y = (p.y + p.vy + ch) % ch;
+        cctx.fillStyle = p.teal ? "rgba(14, 116, 144, 0.24)" : "rgba(184, 107, 53, 0.22)";
+        cctx.beginPath();
+        cctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        cctx.fill();
+        for (let j = i + 1; j < pts.length; j++) {
+          const q = pts[j];
+          const dx = p.x - q.x;
+          const dy = p.y - q.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 135) {
+            cctx.strokeStyle = `rgba(14, 116, 144, ${((1 - dist / 135) * 0.08).toFixed(3)})`;
+            cctx.lineWidth = 0.8;
+            cctx.beginPath();
+            cctx.moveTo(p.x, p.y);
+            cctx.lineTo(q.x, q.y);
+            cctx.stroke();
+          }
+        }
+      }
+      for (let w = waves.length - 1; w >= 0; w--) {
+        const rv = waves[w];
+        rv.r += 7.5;
+        rv.a *= 0.96;
+        if (rv.a < 0.015 || rv.r > Math.max(cw, ch)) {
+          waves.splice(w, 1);
+          continue;
+        }
+        cctx.strokeStyle = `rgba(34, 211, 238, ${rv.a.toFixed(3)})`;
+        cctx.lineWidth = 2;
+        cctx.beginPath();
+        cctx.arc(rv.x, rv.y, rv.r, 0, Math.PI * 2);
+        cctx.stroke();
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+    return {
+      shockwave(x, y) {
+        waves.push({ x: x ?? cw * 0.5, y: y ?? ch * 0.3, r: 24, a: 0.55 });
+      },
+    };
+  })();
+
+  function triggerCardiacSurge(evt) {
     const valves = document.querySelectorAll(".kinetic-valve");
     valves.forEach((v) => {
       v.classList.remove("surging");
@@ -702,6 +879,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     document.body.classList.add("ecg-surge");
     ecg.triggerSurge();
+    if (evt && typeof evt.clientX === "number" && evt.clientX > 0) {
+      cinemaApi.shockwave(evt.clientX, evt.clientY);
+    } else {
+      cinemaApi.shockwave();
+    }
     if (surgeTimer) clearTimeout(surgeTimer);
     surgeTimer = setTimeout(() => {
       valves.forEach((v) => v.classList.remove("surging"));
@@ -709,16 +891,108 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 950);
   }
 
+  // Opening Cinematic Curtain + Replay Button
+  const curtain = document.getElementById("cinemaCurtain");
+  const replayCinemaBtn = document.getElementById("replayCinemaBtn");
+  const instantMode = params.get("instant") === "1";
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let curtainHideTimer = null;
+  function dismissCurtain() {
+    if (!curtain) return;
+    curtain.classList.add("is-done");
+    if (curtainHideTimer) clearTimeout(curtainHideTimer);
+    curtainHideTimer = setTimeout(() => {
+      curtain.hidden = true;
+    }, 680);
+  }
+  if (curtain) {
+    if (instantMode || prefersReduced) {
+      curtain.classList.add("is-done");
+      curtain.hidden = true;
+    } else {
+      setTimeout(dismissCurtain, 1250);
+    }
+  }
+  if (replayCinemaBtn && curtain) {
+    replayCinemaBtn.addEventListener("click", () => {
+      if (curtainHideTimer) clearTimeout(curtainHideTimer);
+      curtain.hidden = false;
+      curtain.classList.remove("is-done");
+      const trace = curtain.querySelector(".curtain-trace");
+      if (trace) {
+        trace.style.animation = "none";
+        void trace.getBoundingClientRect();
+        trace.style.animation = "";
+      }
+      setTimeout(dismissCurtain, 1350);
+    });
+  }
+
+  // Interactive Astrolabe Dissector Tabs
+  const dissectorTabs = document.querySelectorAll(".dtab[data-part]");
+  const dissectorVisual = document.querySelector(".dissector-visual");
+  dissectorTabs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeDissectorPart = btn.getAttribute("data-part") || "halo";
+      dissectorTabs.forEach((b) => b.classList.toggle("active", b === btn));
+      updateDissectorContent();
+      if (dissectorVisual) {
+        dissectorVisual.classList.remove("pulse-hit");
+        void dissectorVisual.getBoundingClientRect();
+        dissectorVisual.classList.add("pulse-hit");
+        setTimeout(() => dissectorVisual.classList.remove("pulse-hit"), 450);
+      }
+    });
+  });
+
+  // Archival Pigment Vault Click-to-Copy
+  document.querySelectorAll(".pigment-card[data-hex]").forEach((card) => {
+    const codeEl = card.querySelector("code");
+    const hex = card.getAttribute("data-hex") || "";
+    card.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(hex);
+      } catch (_) {}
+      if (codeEl) {
+        codeEl.textContent = currentLang === "ar" ? "تم النسخ ✓" : "COPIED ✓";
+        setTimeout(() => {
+          codeEl.textContent = hex;
+        }, 1200);
+      }
+    });
+  });
+
+  // Animated Proof KPI Counter Roll-up
+  if (!prefersReduced && !instantMode) {
+    document.querySelectorAll(".metric-val[data-count]").forEach((el) => {
+      const target = parseFloat(el.getAttribute("data-count") || "0");
+      const decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+      const pad = parseInt(el.getAttribute("data-pad") || "0", 10);
+      const suffix = el.getAttribute("data-suffix") || "";
+      const start = performance.now();
+      const dur = 1100;
+      const step = (now) => {
+        const t = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - t, 3);
+        let txt = (target * eased).toFixed(decimals);
+        if (pad > 0 && decimals === 0) txt = String(Math.round(target * eased)).padStart(pad, "0");
+        el.textContent = `${txt}${suffix}`;
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }
+
   if (navTrigger) {
     navTrigger.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
-      triggerCardiacSurge();
+      triggerCardiacSurge(e);
     });
     navTrigger.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        triggerCardiacSurge();
+        triggerCardiacSurge(e);
       }
     });
   }
@@ -726,7 +1000,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (ecgSurgeBtn) ecgSurgeBtn.addEventListener("click", triggerCardiacSurge);
 
   // Subtle Scroll Reveal Choreography (graceful fallback for tall viewports)
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const reveals = Array.from(document.querySelectorAll(".reveal"));
   if (!prefersReduced && "IntersectionObserver" in window && reveals.length) {
     document.documentElement.classList.add("js-reveal-armed");
@@ -755,9 +1028,37 @@ document.addEventListener("DOMContentLoaded", () => {
     reveals.forEach((el) => el.classList.add("is-visible"));
   }
 
-  // Subtle Damped 3D Tilt on Desktop Fine-Pointer Devices
+  // Desktop Cursor Aura, Specular Card Glare, Magnetic CTAs & Damped 3D Tilt
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const aura = document.getElementById("cursorAura");
   if (!prefersReduced && finePointer) {
+    if (aura) {
+      window.addEventListener(
+        "mousemove",
+        (e) => {
+          aura.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+        },
+        { passive: true }
+      );
+    }
+    document.querySelectorAll(".cinema-sheen-card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${(e.clientX - r.left).toFixed(1)}px`);
+        card.style.setProperty("--my", `${(e.clientY - r.top).toFixed(1)}px`);
+      });
+    });
+    document.querySelectorAll(".magnetic").forEach((btn) => {
+      btn.addEventListener("mousemove", (e) => {
+        const r = btn.getBoundingClientRect();
+        const dx = (e.clientX - r.left - r.width / 2) * 0.14;
+        const dy = (e.clientY - r.top - r.height / 2) * 0.18;
+        btn.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
+      });
+      btn.addEventListener("mouseleave", () => {
+        btn.style.transform = "";
+      });
+    });
     document.querySelectorAll(".plate-frame, .flagship-card, .museum-plate").forEach((el) => {
       const isPlate = el.classList.contains("museum-plate");
       const rxMax = isPlate ? 2.4 : 3.0;
