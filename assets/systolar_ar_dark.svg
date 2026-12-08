@@ -11,9 +11,10 @@
     <path d="M-85 -150Q-37 -163 -5.5 -160.5Q26 -158 43.0 -144.0Q60 -130 66.5 -108.5Q73 -87 73 -63V299L200 327V-60Q200 -113 177.5 -146.5Q155 -180 119.0 -195.5Q83 -211 43.5 -210.0Q4 -209 -30.5 -193.5Q-65 -178 -85 -150Z" transform="translate(22.030,104.000) scale(0.118000,-0.118000)" fill="#F6F2E9"/>
     <path d="M 8 54 L 24 18 L 110 6 L 94 42 Z" transform="translate(271.072,109.664) scale(0.315000)" fill="#D99559"/>
     <path d="M 8 54 L 24 18 L 110 6 L 94 42 Z" transform="translate(154.930,44.764) scale(0.283500)" fill="#D99559"/>
+    <path d="M 0,0 H 11 V 2.2 H 6.6 V 14 H 4.4 V 2.2 H 0 Z M 13.5,14 V 0 H 16.0 L 21.5,8.8 L 27.0,0 H 29.5 V 14 H 27.3 V 3.8 L 22.4,11.6 H 20.6 L 15.7,3.8 V 14 Z" transform="translate(13.500,22.964) scale(0.7200)" fill="#D99559" opacity="0.92"/>
   </g>
   </g>
-  <line x1="110" y1="214" x2="240" y2="214" stroke="#D99559" stroke-width="1.1" stroke-opacity="0.48"/>
-  <line x1="720" y1="214" x2="850" y2="214" stroke="#D99559" stroke-width="1.1" stroke-opacity="0.48"/>
-  <text x="480" y="219" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#22D3EE" letter-spacing="4.2">SYSTOLAR STUDIO · <tspan fill="#9FB0C5">سيستولار · طب × برمجة × فن</tspan></text>
+  <line x1="92" y1="214" x2="188" y2="214" stroke="#D99559" stroke-width="1.1" stroke-opacity="0.48"/>
+  <line x1="772" y1="214" x2="868" y2="214" stroke="#D99559" stroke-width="1.1" stroke-opacity="0.48"/>
+  <text x="480" y="219" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#22D3EE" letter-spacing="3.4">© 2026 SYSTOLAR™ · <tspan fill="#9FB0C5">سيستولار™ · طب × برمجة × فن</tspan></text>
 </svg>

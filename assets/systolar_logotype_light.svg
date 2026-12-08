@@ -155,8 +155,10 @@
 
     <!-- Suspended Calligraphic Nuqta Diamond inside 'A' -->
     <polygon points="555,83 563.5,91.5 555,100 546.5,91.5" fill="#0E7490"/>
+    <!-- Pure-Vector Trademark Mark -->
+    <path d="M 0,0 H 11 V 2.2 H 6.6 V 14 H 4.4 V 2.2 H 0 Z M 13.5,14 V 0 H 16.0 L 21.5,8.8 L 27.0,0 H 29.5 V 14 H 27.3 V 3.8 L 22.4,11.6 H 20.6 L 15.7,3.8 V 14 Z" transform="translate(690, 27) scale(0.95)" fill="#B86B35" opacity="0.92"/>
   </g>
-  <line x1="110" y1="194" x2="228" y2="194" stroke="#B86B35" stroke-width="1.1" stroke-opacity="0.48"/>
-  <line x1="732" y1="194" x2="850" y2="194" stroke="#B86B35" stroke-width="1.1" stroke-opacity="0.48"/>
-  <text x="480" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0E7490" letter-spacing="4.2">STUDIO · MOSTAFA AHMED · <tspan fill="#5B6574">MEDICINE × CODE × ART</tspan></text>
+  <line x1="88" y1="194" x2="178" y2="194" stroke="#B86B35" stroke-width="1.1" stroke-opacity="0.48"/>
+  <line x1="782" y1="194" x2="872" y2="194" stroke="#B86B35" stroke-width="1.1" stroke-opacity="0.48"/>
+  <text x="480" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0E7490" letter-spacing="3.2">© 2026 SYSTOLAR™ · MOSTAFA AHMED · <tspan fill="#5B6574">MEDICINE × CODE × ART</tspan></text>
 </svg>

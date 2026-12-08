@@ -9,16 +9,16 @@ const TRANSLATIONS = {
     hero_name_first: "Mostafa",
     hero_name_last: "Ahmed",
     hero_role:
-      "Medical Student (BSNU) & Founder of SYSTOLAR — a faceless visual lab crafting 3D clinical simulators, intelligent study systems, and scientific art.",
+      "Medical Student (BSNU) & Founder of SYSTOLAR™ — a faceless visual lab crafting 3D clinical simulators, intelligent study systems, and scientific art.",
     ecg_surge_btn: "Surge",
-    hero_cta_primary: "Explore ECG-Master Studio",
+    hero_cta_primary: "Explore ECG-Master Studio™",
     hero_cta_secondary: "Social & Store Links",
     m_installs: "Microsoft Store Installs",
     m_conv: "Store View-to-Install Rate",
     m_rating: "Verified Store Rating",
     m_systems: "Shipped MedTech & Code Systems",
     id_kicker: "FOLIO II — PROPRIETARY IDENTITY & TYPE ATELIER",
-    id_title: "Bilingual Craft — Systolar Display v2.0",
+    id_title: "Bilingual Craft — Systolar Display™ v2.0",
     id_sub:
       "Coined global identity uniting Qalam-Gothic Didone Latin with Smooth Cairo Fatimid Arabic—compiled into our custom OpenType & Web font. Type anything below to test it live.",
     surf_dark: "Deep Ink",
@@ -29,7 +29,7 @@ const TRANSLATIONS = {
     trule_la: "Parallel-Column Fatimid لا & Pure Hollow و",
     trule_dots: "Copper Ruq'ah Double-Dots & ◆ Single Dot",
     flagship_kicker: "FOLIO III — FLAGSHIP APPLICATION",
-    flagship_title: "ECG-Master Studio",
+    flagship_title: "ECG-Master Studio™\u200E",
     flagship_sub:
       "Interactive 3D Cardiac Dipole, EP Isochrone Map & 12-Lead Simulator — built to turn abstract ECG vectors into living visual intuition.",
     ftab_dipole: "3D EP Map & Dipole",
@@ -63,7 +63,7 @@ const TRANSLATIONS = {
     p_habit:
       "Private offline Atomic Habits scoring & 1% compounding progress tracker paired with printable A4 cards.",
     codex_kicker: "FOLIO V — THE SYSTOLAR BRAND CODEX",
-    codex_title: "Why SYSTOLAR? Architecture & Visual Proof",
+    codex_title: "Why SYSTOLAR™? Architecture & Visual Proof",
     codex_sub:
       "Every choice inside SYSTOLAR—from the coined name and +22° cardiac axis to the 60-tick astrolabe seal and dual calligraphy—follows one geometric logic.",
     etym1_p:
@@ -101,7 +101,7 @@ const TRANSLATIONS = {
     copy_btn: "Copy Handle",
     copied_btn: "Copied!",
     links_kicker: "OFFICIAL CHANNELS & STORE",
-    links_title: "Connect With SYSTOLAR",
+    links_title: "Connect With SYSTOLAR™",
     coming_soon: "Soon",
   },
   ar: {
@@ -114,16 +114,16 @@ const TRANSLATIONS = {
     hero_name_first: "مصطفى",
     hero_name_last: "أحمد",
     hero_role:
-      "طالب طب بشري (BSNU) ومؤسس سيستولار (SYSTOLAR) — معمل بصري (بدون ظهور) لبناء المحاكيات الطبية ثلاثية الأبعاد وأنظمة المذاكرة الذكية والفن العلمي.",
+      "طالب طب بشري (BSNU) ومؤسس سيستولار™ (SYSTOLAR™\u200E) — معمل بصري (بدون ظهور) لبناء المحاكيات الطبية ثلاثية الأبعاد وأنظمة المذاكرة الذكية والفن العلمي.",
     ecg_surge_btn: "نبضة",
-    hero_cta_primary: "استكشف ECG-Master Studio",
+    hero_cta_primary: "استكشف ECG-Master Studio™\u200E",
     hero_cta_secondary: "روابط المتجر والمنصات",
     m_installs: "تحميلات متجر مايكروسوفت",
     m_conv: "نسبة التحويل في المتجر",
     m_rating: "تقييم المستخدمين",
     m_systems: "تطبيقات وأنظمة مبنية بالكامل",
     id_kicker: "اللوحة الثانية — الهوية الثنائية وأتيليه الخط الخاص",
-    id_title: "سيستولار — خط ثنائي اللغة مبتكر",
+    id_title: "سيستولار™ — خط ثنائي اللغة مبتكر v2.0",
     id_sub:
       "علامة مبتكرة تجمع بين خط القلم القوطي اللاتيني والكوفي الفاطمي الناعم، مجمّعة في ملف خط حقيقي v2.0. اكتب أي كلمة بالأسفل لتجربته مباشرة.",
     surf_dark: "كحلي ليلي",
@@ -134,7 +134,7 @@ const TRANSLATIONS = {
     trule_la: "حرف (لا) بعمودين متوازيين + واو صافية",
     trule_dots: "شرطة رقعة نحاسية للنقطتين + ألماسة ◆ للنقطة",
     flagship_kicker: "اللوحة الثالثة — المشروع الرئيسي",
-    flagship_title: "ECG-Master Studio",
+    flagship_title: "ECG-Master Studio™\u200E",
     flagship_sub:
       "محاكي تفاعلي ثلاثي الأبعاد لثنائي القطب القلبي وخريطة الـ EP وتخطيط 12-Lead — لتحويل المتجهات الصعبة إلى حدس بصري حي.",
     ftab_dipole: "خريطة 3D EP وثنائي القطب",
@@ -165,7 +165,7 @@ const TRANSLATIONS = {
     p_habit:
       "متتبع عادات أوفلاين بنظام Atomic Habits مع بطاقات طباعة A4 لتثبيت الإنجاز اليومي.",
     codex_kicker: "اللوحة الخامسة — كوديكس هوية سيستولار",
-    codex_title: "ليه اخترنا SYSTOLAR؟ قصة الاسم والشعار والألوان",
+    codex_title: "ليه اخترنا SYSTOLAR™\u200E؟ قصة الاسم والشعار والألوان",
     codex_sub:
       "كل تفصيلة في سيستولار — من نحت الاسم ومحور القلب +22° إلى الأسطرلاب ذي الـ 60 شرطة والخط الثنائي — مبنية على منطق هندسي وعلمي واحد.",
     etym1_p:
@@ -203,7 +203,7 @@ const TRANSLATIONS = {
     copy_btn: "نسخ المعرّف",
     copied_btn: "تم النسخ!",
     links_kicker: "القنوات الرسمية والمتجر",
-    links_title: "تواصل مع SYSTOLAR",
+    links_title: "تواصل مع SYSTOLAR™\u200E",
     coming_soon: "قريباً",
   },
 };
