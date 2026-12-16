@@ -28,10 +28,10 @@ const TRANSLATIONS = {
     trule_en: "Qalam-Gothic Didone + Teal ◆ inside A",
     trule_la: "Parallel-Column Fatimid لا & Pure Hollow و",
     trule_dots: "Copper Ruq'ah Double-Dots & ◆ Single Dot",
-    flagship_kicker: "FOLIO III — FLAGSHIP APPLICATION",
-    flagship_title: "ECG-Master Studio™\u200E",
+    flagship_kicker: "FOLIO III — FLAGSHIP APPLICATIONS",
+    flagship_title: "ECG-Master Studio™ & AqarDesk",
     flagship_sub:
-      "Interactive 3D Cardiac Dipole, EP Isochrone Map & 12-Lead Simulator — built to turn abstract ECG vectors into living visual intuition.",
+      "Two native Windows desktop suites engineered by SYSTOLAR™ Studio — 3D clinical electrophysiology simulation and offline commercial real estate accounting.",
     ftab_dipole: "3D EP Map & Dipole",
     ftab_leads: "Side-by-Side & ICU",
     ftab_cases: "72 Clinical Cases",
@@ -40,6 +40,16 @@ const TRANSLATIONS = {
       "Instead of memorizing flat static ECG strips, ECG-Master v4.1 renders a live rotating 3D heart dipole & 5–105 ms EP activation map synchronized with all 12 leads, side-by-side differential compare, ICU ACLS simulation, and 72 clinical cases.",
     flagship_cta_store: "Download on Microsoft Store",
     flagship_cta_exe: "Direct Installer (.exe v4.1)",
+    aqar_kicker: "NEW COMMERCIAL RELEASE · WINDOWS 10 & 11",
+    aqar_name: "AqarDesk (عقار ديسك) v6.0",
+    atab_overview: "Portfolio & NOI",
+    atab_reports: "PDF & Tafqeet",
+    atab_privacy: "Offline & Water",
+    aqar_box_title: "Private-Banking Clarity for Real Estate Portfolios",
+    aqar_desc:
+      "Built for landlords and property management offices replacing scattered spreadsheets and paper receipt books. Track multi-building rent rolls, partial payments, lease expirations, and 6-month Net Operating Income (NOI) in a serene Windows 11 workspace.",
+    aqar_cta_store: "Try Free 15 Days on Microsoft Store",
+    aqar_cta_trailer: "Watch Official Trailer",
     atelier_kicker: "FOLIO IV — THE SOFTWARE ATELIER",
     atelier_title: "Built Systems & Engineering Works",
     flt_all: "All (8)",
@@ -53,7 +63,7 @@ const TRANSLATIONS = {
     p_cvs:
       "Interactive cardiovascular hemodynamics, Wiggers diagram, and cardiac cycle visualization simulator.",
     p_prop:
-      "Clean offline property and rental ledger software designed for tracking multi-building leases and payments.",
+      "Commercial offline property accounting suite with rent rolls, shared water billing, audit-grade PDF statements with Arabic/English Tafqeet, and 4-sheet Excel export.",
     p_morse:
       "Real-time Morse code audio synthesizer, visual decoder, and progressive rhythmic drill trainer.",
     p_typing:
@@ -133,10 +143,10 @@ const TRANSLATIONS = {
     trule_en: "خط لاتيني Didone + ألماسة فيروزية داخل A",
     trule_la: "حرف (لا) بعمودين متوازيين + واو صافية",
     trule_dots: "شرطة رقعة نحاسية للنقطتين + ألماسة ◆ للنقطة",
-    flagship_kicker: "اللوحة الثالثة — المشروع الرئيسي",
-    flagship_title: "ECG-Master Studio™\u200E",
+    flagship_kicker: "اللوحة الثالثة — التطبيقات الرئيسية",
+    flagship_title: "ECG-Master Studio™ و AqarDesk (عقار ديسك)",
     flagship_sub:
-      "محاكي تفاعلي ثلاثي الأبعاد لثنائي القطب القلبي وخريطة الـ EP وتخطيط 12-Lead — لتحويل المتجهات الصعبة إلى حدس بصري حي.",
+      "تطبيقان مكتبيان أصليان لنظام ويندوز من تطوير SYSTOLAR™ Studio — محاكاة فسيولوجيا القلب ثلاثية الأبعاد، ومحاسبة وإدارة العقارات التجارية بالكامل أوفلاين.",
     ftab_dipole: "خريطة 3D EP وثنائي القطب",
     ftab_leads: "مقارنة الحالات والطوارئ",
     ftab_cases: "72 حالة إكلينيكية",
@@ -145,6 +155,16 @@ const TRANSLATIONS = {
       "بدل حفظ ورق رسم القلب الجامد، الإصدار 4.1 بيرسم قلب 3D حي بخريطة تنشيط 5–105ms متزامن مع الـ 12 مسرى، وشاشة مقارنة جنبًا إلى جنب، ومحاكاة إنعاش الطوارئ ACLS عبر 72 حالة إكلينيكية.",
     flagship_cta_store: "تحميل من Microsoft Store",
     flagship_cta_exe: "تحميل مباشر للويندوز (.exe v4.1)",
+    aqar_kicker: "إصدار تجاري جديد · لويندوز 10 و 11",
+    aqar_name: "عقار ديسك — AqarDesk v6.0",
+    atab_overview: "المحفظة وصافي الدخل",
+    atab_reports: "كشف المالك والتفقيط",
+    atab_privacy: "المياه والخصوصية",
+    aqar_box_title: "محاسبة عقارية تجارية بمستوى مكاتب المراجعة",
+    aqar_desc:
+      "صُمم لأصحاب العمارات ومكاتب إدارة الأملاك ليغنيهم عن شيتات الإكسل المتعبة ودفاتر الإيصالات الورقية — متابعة شاملة للوحدات، التحصيل والدفعات الجزئية، تنبيهات تجديد العقود، وصافي الدخل التشغيلي (NOI) بوضوح تام.",
+    aqar_cta_store: "جرّبه مجاناً 15 يوم على Microsoft Store",
+    aqar_cta_trailer: "شاهد التريلر الرسمي",
     atelier_kicker: "اللوحة الرابعة — أتيليه البرمجيات",
     atelier_title: "الأدوات والأنظمة البرمجية",
     flt_all: "الكل (8)",
@@ -158,7 +178,7 @@ const TRANSLATIONS = {
     p_cvs:
       "محاكي تفاعلي لديناميكا الدورة الدموية ومنحنى Wiggers ومراحل نبض القلب.",
     p_prop:
-      "برنامج ديسكتوب لإدارة العقارات والإيجارات وحسابات المباني يعمل بالكامل أوفلاين.",
+      "برنامج محاسبة وإدارة عقارات تجاري أوفلاين (عقار ديسك v6.0) بتحصيل الإيجارات وتوزيع فاتورة المياه وكشف حساب المالك وسندات القبض المفقطة PDF وتصدير Excel.",
     p_morse: "مولّد ومحلل صوتي لإشارات مورس لتدريب الأذن والإيقاع.",
     p_typing: "بيئة تدريب سرعة ودقة الكتابة على الكيبورد للمبرمجين وطلبة الطب.",
     p_chess: "أداة تحليل أنماط الشطرنج التكتيكية ومراجعة الأخطاء بعد المباريات.",
@@ -292,8 +312,42 @@ const DISSECTOR_PARTS = {
   },
 };
 
+const AQARDESK_TABS = {
+  overview: {
+    en: {
+      title: "Private-Banking Clarity for Real Estate Portfolios",
+      body: "Built for landlords and property management offices replacing scattered spreadsheets and paper receipt books. Track multi-building rent rolls, partial payments, lease expirations, and 6-month Net Operating Income (NOI) in a serene Windows 11 workspace.",
+    },
+    ar: {
+      title: "محاسبة عقارية تجارية بمستوى مكاتب المراجعة",
+      body: "صُمم لأصحاب العمارات ومكاتب إدارة الأملاك ليغنيهم عن شيتات الإكسل المتعبة ودفاتر الإيصالات الورقية — متابعة شاملة للوحدات، التحصيل والدفعات الجزئية، تنبيهات تجديد العقود، وصافي الدخل التشغيلي (NOI) بوضوح تام.",
+    },
+  },
+  reports: {
+    en: {
+      title: "Audit-Grade PDF Statements, Official Receipts & 4-Sheet Excel",
+      body: "Generate formal Monthly Owner Financial Statements, commercial Rent Receipts with grammatical English & Arabic amount-in-words (Tafqeet), Deposit Settlements, Lease Summaries stamped with your office letterhead, plus formatted 4-sheet .xlsx workbooks.",
+    },
+    ar: {
+      title: "كشف حساب مالك وسند قبض بالتفقيط + Excel من 4 شيتات",
+      body: "إصدار فوري لكشف المالك الشهري وسند قبض الإيجار الرسمي بتفقيط عربي وإنجليزي سليم وتصفية التأمين وملخص العقد بترويسة مكتبك وخانات التوقيع والختم، بالإضافة إلى تصدير دفتر المحفظة إلى ملف Excel من 4 شيتات.",
+    },
+  },
+  privacy: {
+    en: {
+      title: "Shared Water Billing & 100% Local Offline Privacy",
+      body: "Split shared building water bills by meter readings or unit shares, send 1-click WhatsApp receipt summaries, and keep every tenant record and financial figure 100% local on your own PC — one-time purchase with a 15-day Microsoft Store free trial.",
+    },
+    ar: {
+      title: "توزيع فاتورة المياه وخصوصية 100% بدون سحابة ولا اشتراك",
+      body: "سجّل قراءات العدادات وقسّم فاتورة المياه المشتركة على الشقق تلقائياً مع إرسال الإيصال عبر واتساب، مع حفظ جميع بياناتك محلياً على جهازك فقط — دفع مرة واحدة بدون اشتراكات شهرية مع تجربة مجانية 15 يوم.",
+    },
+  },
+};
+
 let currentLang = "en";
 let activeFlagshipTab = "dipole";
+let activeAqarTab = "overview";
 let activeDissectorPart = "halo";
 let userEditedTester = false;
 
@@ -323,6 +377,23 @@ function updateFlagshipTabContent() {
   }
 }
 
+function updateAqarTabContent() {
+  const titleEl = document.getElementById("aqarTabTitle");
+  const bodyEl = document.getElementById("aqarTabBody");
+  const data = AQARDESK_TABS[activeAqarTab]?.[currentLang];
+  if (data && titleEl && bodyEl) {
+    titleEl.textContent = data.title;
+    bodyEl.textContent = data.body;
+  }
+  const previewImg = document.getElementById("aqarDeskPreviewImg");
+  if (previewImg) {
+    previewImg.src =
+      currentLang === "ar"
+        ? "assets/aqardesk_dashboard_ar.png"
+        : "assets/aqardesk_dashboard_en.png";
+  }
+}
+
 function setLanguage(lang) {
   currentLang = lang === "ar" ? "ar" : "en";
   document.documentElement.lang = currentLang;
@@ -335,6 +406,7 @@ function setLanguage(lang) {
     }
   });
   updateFlagshipTabContent();
+  updateAqarTabContent();
   updateDissectorContent();
   const toggleBtn = document.getElementById("langToggle");
   if (toggleBtn) {
@@ -634,8 +706,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Flagship Clinical Capability Tabs
-  const ftabs = document.querySelectorAll(".ftab");
+  // Flagship Clinical Capability Tabs (ECG-Master)
+  const ftabs = document.querySelectorAll(".ftab[data-ftab]");
   ftabs.forEach((tab) => {
     tab.addEventListener("click", () => {
       activeFlagshipTab = tab.getAttribute("data-ftab") || "dipole";
@@ -645,6 +717,20 @@ document.addEventListener("DOMContentLoaded", () => {
         t.setAttribute("aria-selected", active ? "true" : "false");
       });
       updateFlagshipTabContent();
+    });
+  });
+
+  // Co-Flagship Commercial Capability Tabs (AqarDesk)
+  const atabs = document.querySelectorAll(".ftab[data-atab]");
+  atabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeAqarTab = tab.getAttribute("data-atab") || "overview";
+      atabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      updateAqarTabContent();
     });
   });
 

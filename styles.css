@@ -2190,3 +2190,63 @@ html[lang="ar"] .brass-plaque h4 {
   .lightbox-stage { gap: 8px; }
   .lightbox-nav { width: 36px; height: 36px; font-size: 1.4rem; }
 }
+
+
+/* Co-Flagship AqarDesk Enhancements */
+.flagship-aqardesk {
+  margin-top: 34px;
+}
+.aqar-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.aqar-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(16, 33, 56, 0.18);
+  flex-shrink: 0;
+}
+.aqar-kicker {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--teal);
+}
+.aqar-name {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+html[lang="ar"] .aqar-kicker,
+html[lang="ar"] .aqar-name {
+  font-family: var(--ar-sans);
+  letter-spacing: 0;
+}
+.proj-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.proj-store-link {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--teal);
+  text-decoration: none;
+  padding: 3px 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(14, 116, 144, 0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.proj-store-link:hover {
+  background: var(--teal);
+  color: #ffffff;
+}
