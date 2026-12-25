@@ -29,9 +29,19 @@ const TRANSLATIONS = {
     trule_la: "Parallel-Column Fatimid لا & Pure Hollow و",
     trule_dots: "Copper Ruq'ah Double-Dots & ◆ Single Dot",
     flagship_kicker: "FOLIO III — FLAGSHIP APPLICATIONS",
-    flagship_title: "ECG-Master Studio™ & AqarDesk",
+    flagship_title: "Micro-Lab 3D, ECG-Master Studio™ & AqarDesk",
     flagship_sub:
-      "Two native Windows desktop suites engineered by SYSTOLAR™ Studio — 3D clinical electrophysiology simulation and offline commercial real estate accounting.",
+      "Three native Windows desktop suites engineered by SYSTOLAR™ Studio — 3D clinical microbiology & OSPE simulation, 3D cardiac electrophysiology, and offline commercial property accounting.",
+    micro_kicker: "NEW FLAGSHIP RELEASE · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "SYSTOLAR™ Micro-Lab 3D v5.0",
+    mtab_lab: "3-Bench 3D Lab",
+    mtab_optics: "5 Optics & Caliper",
+    mtab_hospital: "Diagnostics & OSPE",
+    micro_box_title: "Walk-Around 3-Bench Clinical Microbiology Workstation",
+    micro_desc:
+      "Master real aseptic microbiology from Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack) to Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope) and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) with a 14-step illustrated guided lesson.",
+    micro_cta_store: "Download Free on Microsoft Store",
+    micro_cta_manual: "Illustrated Manual (12-Page PDF)",
     ftab_dipole: "3D EP Map & Dipole",
     ftab_leads: "Side-by-Side & ICU",
     ftab_cases: "72 Clinical Cases",
@@ -52,10 +62,12 @@ const TRANSLATIONS = {
     aqar_cta_trailer: "Watch Official Trailer",
     atelier_kicker: "FOLIO IV — THE SOFTWARE ATELIER",
     atelier_title: "Built Systems & Engineering Works",
-    flt_all: "All (8)",
+    flt_all: "All (9)",
     flt_medtech: "MedTech",
     flt_study: "Study Systems",
     flt_eng: "Engineering",
+    p_micro:
+      "Flagship v5.0 3-Bench clinical microbiology workstation: 48 pathogens, 16 media, 5 microscope optics, Kirby-Bauer digital caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, 49-page book & 100-pt OSPE exams.",
     p_ecg:
       "Flagship v4.1 3D cardiac dipole & 12-lead simulator with 72 cases, EP isochrone map, side-by-side compare, and ICU ACLS mode.",
     p_resp:
@@ -144,9 +156,19 @@ const TRANSLATIONS = {
     trule_la: "حرف (لا) بعمودين متوازيين + واو صافية",
     trule_dots: "شرطة رقعة نحاسية للنقطتين + ألماسة ◆ للنقطة",
     flagship_kicker: "اللوحة الثالثة — التطبيقات الرئيسية",
-    flagship_title: "ECG-Master Studio™ و AqarDesk (عقار ديسك)",
+    flagship_title: "Micro-Lab 3D\u200E و ECG-Master Studio™\u200E و AqarDesk\u200E",
     flagship_sub:
-      "تطبيقان مكتبيان أصليان لنظام ويندوز من تطوير SYSTOLAR™ Studio — محاكاة فسيولوجيا القلب ثلاثية الأبعاد، ومحاسبة وإدارة العقارات التجارية بالكامل أوفلاين.",
+      "ثلاثة تطبيقات مكتبية أصلية لنظام ويندوز من تطوير SYSTOLAR™ Studio — معمل الميكروبيولوجيا الإكلينيكية ثلاثي الأبعاد، محاكي كهرباء القلب 3D، ومحاسبة وإدارة العقارات التجارية أوفلاين.",
+    micro_kicker: "إصدار رئيسي جديد · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "معمل الميكروبيولوجيا ثلاثي الأبعاد — SYSTOLAR™ Micro-Lab 3D v5.0",
+    mtab_lab: "معمل الـ 3 بنشات 3D",
+    mtab_optics: "العدسات الـ 5 والكاليبر",
+    mtab_hospital: "التشخيص وامتحان OSPE",
+    micro_box_title: "معمل ميكروبيولوجيا إكلينيكية كامل من 3 بنشات بنظام حر ثلاثي الأبعاد",
+    micro_desc:
+      "تدرّب عملياً على التعقيم والزراعة عبر 3 بنشات كاملة: بنش 1 (الحضّانة 37°، جرة GasPak اللاهوائية، كابينة الأمان الحيوي BSC، لهب البنزن و16 ميديا)، بنش 2 (حوض الصبغة، 6 زجاجات كواشف، مصباح Wood's UV والمايكروسكوب 100x)، وبنش 3 (حامل الاختبارات الكيميائية، MALDI-TOF/VITEK 2 والأوتوكلاف 121°) مع درس إرشادي مصوّر من 14 خطوة.",
+    micro_cta_store: "تحميل مجاني من Microsoft Store",
+    micro_cta_manual: "المانيوال المصوّر (12 صفحة PDF)",
     ftab_dipole: "خريطة 3D EP وثنائي القطب",
     ftab_leads: "مقارنة الحالات والطوارئ",
     ftab_cases: "72 حالة إكلينيكية",
@@ -167,10 +189,12 @@ const TRANSLATIONS = {
     aqar_cta_trailer: "شاهد التريلر الرسمي",
     atelier_kicker: "اللوحة الرابعة — أتيليه البرمجيات",
     atelier_title: "الأدوات والأنظمة البرمجية",
-    flt_all: "الكل (8)",
+    flt_all: "الكل (9)",
     flt_medtech: "تطبيقات طبية",
     flt_study: "أنظمة مذاكرة",
     flt_eng: "هندسة وأدوات",
+    p_micro:
+      "الإصدار الرائد v5.0: معمل ميكروبيولوجيا 3D من 3 بنشات، 48 ميكروب، 16 ميديا، 5 عدسات ميكروسكوب، كاليبر Kirby-Bauer رقمي، MALDI-TOF وWet-Lab QC وكتاب 49 صفحة وامتحان OSPE من 100 نقطة — مجاني 100%.",
     p_ecg:
       "المشروع الرائد v4.1: محاكي قلب 3D وخريطة EP ومقارنة تفريقية وإنعاش ACLS عبر 72 حالة إكلينيكية.",
     p_resp:
@@ -345,11 +369,63 @@ const AQARDESK_TABS = {
   },
 };
 
+const MICROLAB_TABS = {
+  lab: {
+    img: "assets/microlab_bench.jpg",
+    en: {
+      title: "Walk-Around 3-Bench Clinical Microbiology Workstation",
+      body: "Master real aseptic microbiology across Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack), Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope), and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) — guided by a 14-step illustrated lesson with 3D beacons.",
+    },
+    ar: {
+      title: "معمل ميكروبيولوجيا إكلينيكية كامل من 3 بنشات بنظام حر ثلاثي الأبعاد",
+      body: "تدرّب عملياً على التعقيم والزراعة عبر 3 بنشات كاملة: بنش 1 (الحضّانة 37°، جرة GasPak اللاهوائية، كابينة الأمان الحيوي BSC، لهب البنزن و16 ميديا)، بنش 2 (حوض الصبغة، 6 زجاجات كواشف، مصباح Wood's UV والمايكروسكوب 100x)، وبنش 3 (حامل الاختبارات الكيميائية، MALDI-TOF/VITEK 2 والأوتوكلاف 121°) مع درس إرشادي مصوّر من 14 خطوة.",
+    },
+  },
+  optics: {
+    img: "assets/microlab_optics.jpg",
+    en: {
+      title: "5 Microscope Optical Modes & Interactive Kirby-Bauer Caliper",
+      body: "Switch live between Brightfield 100x Oil Immersion, 365nm UV Epifluorescence (Auramine-Rhodamine & Calcofluor), Darkfield Spirochetes, Phase-Contrast, and Hanging-Drop Motility (with 25°C/37°C toggle) — plus a draggable digital Vernier Caliper for CLSI M100 antibiotic disk diffusion & E-Test MIC strips.",
+    },
+    ar: {
+      title: "5 أوضاع بصرية للمايكروسكوب وكاليبر Kirby-Bauer الرقمي التفاعلي",
+      body: "بدّل مباشرة بين Brightfield بزيت الغمر 100x، والأشعة الفوق بنفسجية 365nm UV (لعصيات الدرن والفطريات)، والـ Darkfield للولبيات، والـ Phase-Contrast، والحركة الحية مع تبديل حرارة 25°/37° — بالإضافة إلى كاليبر رقمي لقياس هالات المضادات الحيوية بالمليمتر حسب CLSI M100.",
+    },
+  },
+  hospital: {
+    img: "assets/microlab_diagnostics.jpg",
+    en: {
+      title: "MALDI-TOF MS, Wet-Lab QC, 49-Page Book & 100-Pt Blind OSPE",
+      body: "Inspect TSI/IMViC/CAMP enzyme color chemistry in Visual Zoom Lab, read MALDI-TOF m/z spectra, VITEK 2 antibiograms & qPCR curves, run 121°C Autoclave spore QC and 1 uL Urine CFU counts, study from the 49-page illustrated textbook & 48×48 compare matrix, and earn Distinction on timed OSPE exams with SYST-XXXX codes.",
+    },
+    ar: {
+      title: "أجهزة المستشفى (MALDI-TOF وWet-Lab QC) وكتاب 49 صفحة وامتحان OSPE",
+      body: "افحص تغيّر ألوان الـ TSI/IMViC/CAMP، واقرأ أطياف MALDI-TOF وجداول VITEK 2 ومنحنيات qPCR، وطبق فحوصات Wet-Lab QC (عدّ البول، ميكرودايليوشن 96 بئر، تعقيم الأوتوكلاف 121°)، وذاكر من الكتاب المصوّر (49 صفحة) ومقارنة 48×48، واختبر نفسك في امتحان OSPE من 100 نقطة مع تصدير شهادات PDF.",
+    },
+  },
+};
+
 let currentLang = "en";
+let activeMicroTab = "lab";
 let activeFlagshipTab = "dipole";
 let activeAqarTab = "overview";
 let activeDissectorPart = "halo";
 let userEditedTester = false;
+
+function updateMicroTabContent() {
+  const titleEl = document.getElementById("microTabTitle");
+  const bodyEl = document.getElementById("microTabBody");
+  const entry = MICROLAB_TABS[activeMicroTab];
+  const data = entry?.[currentLang];
+  if (data && titleEl && bodyEl) {
+    titleEl.textContent = data.title;
+    bodyEl.textContent = data.body;
+  }
+  const previewImg = document.getElementById("microLabPreviewImg");
+  if (previewImg && entry?.img) {
+    previewImg.src = entry.img;
+  }
+}
 
 function updateDissectorContent() {
   const tagEl = document.getElementById("dissectorTag");
@@ -405,6 +481,7 @@ function setLanguage(lang) {
       el.textContent = dict[key];
     }
   });
+  updateMicroTabContent();
   updateFlagshipTabContent();
   updateAqarTabContent();
   updateDissectorContent();
@@ -703,6 +780,20 @@ document.addEventListener("DOMContentLoaded", () => {
           ? "assets/systolar_bilingual_light.svg"
           : "assets/systolar_bilingual_dark.svg";
       }
+    });
+  });
+
+  // Flagship Clinical Capability Tabs (SYSTOLAR Micro-Lab 3D)
+  const mtabs = document.querySelectorAll(".ftab[data-mtab]");
+  mtabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeMicroTab = tab.getAttribute("data-mtab") || "lab";
+      mtabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      updateMicroTabContent();
     });
   });
 
