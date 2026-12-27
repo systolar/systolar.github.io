@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SYSTOLAR™ Micro-Lab 3D v5.1 — Free Offline 3D Clinical Microbiology Simulator (Windows)</title>
+  <meta name="description" content="SYSTOLAR Micro-Lab 3D v5.1 University Edition: 100% free, 100% offline 3D clinical microbiology simulator for Windows 10/11 (~13 MB, Pure C99 + OpenGL 3.3). 48 WHO pathogens, 16 media, 9 stains, 5 microscope optics, live CLSI M100 Ed34 &amp; EUCAST v14.0 caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, Proctor Mode &amp; PDF/LMS CSV exports." />
+  <meta name="keywords" content="SYSTOLAR Micro-Lab 3D, free 3D clinical microbiology simulator, offline Labster alternative, Gram stain simulator Windows, Kirby-Bauer caliper CLSI M100 EUCAST v14.0, MALDI-TOF simulator, OSPE microbiology exam, virtual microbiology lab free" />
+  <meta name="author" content="Mostafa Ahmed (SYSTOLAR Studio)" />
+  <link rel="canonical" href="https://systolar.github.io/microlab3d.html" />
+  <link rel="alternate" type="text/plain" href="https://systolar.github.io/llms.txt" title="SYSTOLAR Micro-Lab 3D LLM Knowledge Base" />
+  <meta property="og:site_name" content="SYSTOLAR™" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://systolar.github.io/microlab3d.html" />
+  <meta property="og:title" content="SYSTOLAR™ Micro-Lab 3D v5.1 — Free Offline 3D Clinical Microbiology Simulator" />
+  <meta property="og:description" content="Pure C99 + OpenGL 3.3 (~13 MB). 48 WHO pathogens, 16 media, 9 stains, 5 microscope optics, live CLSI M100 &amp; EUCAST v14.0 caliper, MALDI-TOF/VITEK 2, and proctored OSPE transcripts. 100% free &amp; offline." />
+  <meta property="og:image" content="https://systolar.github.io/assets/og_microlab3d.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SYSTOLAR™ Micro-Lab 3D v5.1 — Free Offline 3D Clinical Microbiology Simulator" />
+  <meta name="twitter:description" content="13 MB Pure C99 + OpenGL 3.3 clinical microbiology workstation for Windows. 48 pathogens, 5 optics, CLSI + EUCAST caliper, Proctor Mode &amp; PDF/LMS exports. 100% Free." />
+  <meta name="twitter:image" content="https://systolar.github.io/assets/og_microlab3d.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .sub-hero {
+      padding: 64px 0 52px;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(34, 211, 238, 0.14), transparent 44%),
+        radial-gradient(circle at 12% 84%, rgba(217, 149, 89, 0.14), transparent 42%),
+        linear-gradient(155deg, #091423 0%, #102138 62%, #132a46 100%);
+      color: var(--cream);
+      border-bottom: 1px solid rgba(217, 149, 89, 0.36);
+    }
+    .sub-hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .sub-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .sub-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 211, 238, 0.42);
+      background: rgba(14, 116, 144, 0.22);
+      color: #a5f3fc;
+    }
+    .sub-pill.copper {
+      border-color: rgba(217, 149, 89, 0.55);
+      background: rgba(184, 107, 53, 0.2);
+      color: var(--copper-pale);
+    }
+    .sub-hero h1 {
+      font-family: var(--display);
+      font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+      line-height: 1.1;
+      letter-spacing: 0.6px;
+      color: var(--cream);
+      margin-bottom: 16px;
+    }
+    .sub-hero h1 .accent { color: var(--copper-pale); }
+    .sub-lead {
+      font-size: 1.04rem;
+      color: #d7e2ee;
+      max-width: 60ch;
+      margin-bottom: 24px;
+    }
+    .sub-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .btn-cyan {
+      background: var(--teal-bright);
+      color: var(--navy-deep);
+      border: 1px solid #67e8f9;
+      box-shadow: 0 10px 26px rgba(34, 211, 238, 0.26);
+    }
+    .btn-cyan:hover {
+      background: #67e8f9;
+      color: var(--navy-deep);
+    }
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--cream);
+      border: 1px solid rgba(242, 196, 146, 0.45);
+    }
+    .btn-ghost-light:hover {
+      background: rgba(217, 149, 89, 0.18);
+      border-color: var(--copper-pale);
+      color: var(--cream);
+    }
+    .sub-meta-line {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: #9fb0c5;
+      letter-spacing: 0.9px;
+    }
+    .hero-shot-card {
+      background: #0b192c;
+      border: 1px solid rgba(217, 149, 89, 0.45);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 26px 60px rgba(4, 10, 20, 0.55);
+    }
+    .hero-shot-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 14px;
+      background: #07111e;
+      border-bottom: 1px solid rgba(217, 149, 89, 0.22);
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 1.3px;
+      color: var(--copper-pale);
+    }
+    .hero-shot-card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 1px;
+      background: var(--rule-strong);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: -28px auto 0;
+      position: relative;
+      z-index: 5;
+      box-shadow: 0 16px 36px rgba(16, 33, 56, 0.08);
+    }
+    .spec-cell {
+      background: #ffffff;
+      padding: 18px 14px;
+      text-align: center;
+    }
+    .spec-val {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .spec-val.teal { color: var(--teal); }
+    .spec-val.copper { color: var(--copper); }
+    .spec-lbl {
+      margin-top: 4px;
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 1px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .sec {
+      padding: 68px 0;
+    }
+    .sec-alt {
+      background: var(--vellum);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .sec-navy {
+      background: linear-gradient(160deg, #0b1829 0%, #102138 100%);
+      color: var(--cream);
+      border-top: 1px solid rgba(217, 149, 89, 0.35);
+      border-bottom: 1px solid rgba(217, 149, 89, 0.35);
+    }
+    .sec-head {
+      margin-bottom: 34px;
+      max-width: 78ch;
+    }
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+      color: var(--navy);
+      margin-top: 6px;
+      line-height: 1.2;
+    }
+    .sec-navy .sec-head h2 { color: var(--cream); }
+    .sec-head p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .sec-navy .sec-head p { color: #c5d4e4; }
+    .shot-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .shot-card {
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 28px rgba(16, 33, 56, 0.06);
+    }
+    .shot-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: var(--navy-deep);
+    }
+    .shot-card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .shot-card-body h3 {
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    .shot-card-body p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .cap-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .cap-card .mono { display: block; margin-bottom: 8px; }
+    .cap-card h3 {
+      font-family: var(--serif);
+      font-size: 1.14rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .cap-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .cap-list {
+      margin-top: 10px;
+      padding-left: 18px;
+      font-size: 0.87rem;
+      color: var(--navy-soft);
+    }
+    .cap-list li { margin-bottom: 4px; }
+    .v51-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .v51-card {
+      background: rgba(20, 40, 67, 0.82);
+      border: 1px solid rgba(217, 149, 89, 0.34);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .v51-card h3 {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      color: var(--cream);
+      margin: 6px 0 10px;
+    }
+    .v51-card p {
+      font-size: 0.92rem;
+      color: #c8d6e5;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      box-shadow: 0 12px 30px rgba(16, 33, 56, 0.06);
+    }
+    .cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      font-size: 0.92rem;
+    }
+    .cmp-table th, .cmp-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    .cmp-table thead th {
+      background: var(--navy);
+      color: var(--cream);
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .cmp-table thead th.col-systolar {
+      background: #0c3547;
+      color: #a5f3fc;
+      border-left: 2px solid var(--teal-bright);
+      border-right: 2px solid var(--teal-bright);
+    }
+    .cmp-table tbody td.col-systolar {
+      background: #f1fafc;
+      font-weight: 600;
+      color: var(--navy);
+      border-left: 2px solid rgba(14, 116, 144, 0.25);
+      border-right: 2px solid rgba(14, 116, 144, 0.25);
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .ar-summary-box {
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-right: 4px solid var(--copper);
+      border-radius: 10px;
+      padding: 26px 28px;
+      font-family: var(--ar-sans);
+    }
+    .ar-summary-box h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .ar-summary-box p {
+      color: var(--navy-soft);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+    .ar-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .ar-chip {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid rgba(14, 116, 144, 0.25);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+    .faq-item h3 {
+      font-family: var(--serif);
+      font-size: 1.04rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-item p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .sub-nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-family: var(--display);
+      font-size: 1.15rem;
+      letter-spacing: 1.8px;
+    }
+    .sub-nav-brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--copper);
+    }
+    .sub-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .sub-nav-links a {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .sub-nav-links a:hover, .sub-nav-links a.active {
+      color: var(--copper);
+    }
+    .sub-nav-links a.btn-primary, .sub-nav-links a.btn-primary:hover {
+      color: var(--cream);
+    }
+    .bottom-cta-band {
+      background: linear-gradient(135deg, #091423 0%, #142843 100%);
+      border: 1px solid rgba(217, 149, 89, 0.45);
+      border-radius: 14px;
+      padding: 36px 34px;
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .bottom-cta-band h2 {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+    }
+    .bottom-cta-band p {
+      color: #c8d6e5;
+      max-width: 56ch;
+    }
+    @media (max-width: 960px) {
+      .sub-hero-grid, .shot-grid-3, .cap-grid, .v51-grid, .faq-grid { grid-template-columns: 1fr; }
+      .spec-strip { grid-template-columns: repeat(3, 1fr); margin-top: 20px; }
+    }
+    @media (max-width: 600px) {
+      .spec-strip { grid-template-columns: repeat(2, 1fr); }
+      .sub-nav-links { gap: 12px; font-size: 0.82rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://systolar.github.io/microlab3d.html#software",
+        "name": "SYSTOLAR Micro-Lab 3D",
+        "alternateName": ["SYSTOLAR 3D Microbiology lab", "SYSTOLAR Micro-Lab 3D v5.1 University Edition"],
+        "softwareVersion": "5.1.0.0",
+        "applicationCategory": "MedicalApplication",
+        "applicationSubCategory": "Clinical Microbiology Virtual Laboratory & OSPE Simulator",
+        "operatingSystem": "Windows 10, Windows 11 (x64)",
+        "fileSize": "13MB",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "downloadUrl": "https://apps.microsoft.com/detail/9PCWPP3Q9N3L",
+        "installUrl": "https://apps.microsoft.com/detail/9PCWPP3Q9N3L",
+        "url": "https://systolar.github.io/microlab3d.html",
+        "screenshot": [
+          "https://systolar.github.io/assets/microlab_bench.jpg",
+          "https://systolar.github.io/assets/microlab_optics.jpg",
+          "https://systolar.github.io/assets/microlab_diagnostics.jpg"
+        ],
+        "image": "https://systolar.github.io/assets/og_microlab3d.png",
+        "description": "100% free, 100% offline 3D clinical microbiology simulator for Windows built in Pure C99 and OpenGL 3.3 Core (~13 MB MSIX). Features 48 WHO-priority pathogens, 16 culture media, 9 stains, 5 microscope optics, live CLSI M100 Ed34 and EUCAST v14.0 Kirby-Bauer digital Vernier caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, University Proctor Lock, UNIV-XXXX OSPE circuits, VERIFY-XXXXXXXX tamper-evident seals, and native PDF 1.4 / LMS CSV exports.",
+        "featureList": [
+          "Pure C99 + OpenGL 3.3 Core native engine (~13 MB MSIX, runs smoothly on Intel UHD laptops)",
+          "48 WHO-priority clinical pathogens across 7 organ-system modules",
+          "16 selective and differential culture media with 4-quadrant streaking physics",
+          "9 live stain chemistries including Bunsen heat-fixing and alcohol over-decolorization",
+          "5 microscope optical modalities: Brightfield 100x Oil, 365nm UV Epifluorescence, Darkfield, Phase-Contrast, 25C/37C Motility",
+          "Live CLSI M100 Ed34 and EUCAST v14.0 breakpoint standard toggle with EUCAST I (increased exposure) and ATU warnings",
+          "Interactive Kirby-Bauer digital Vernier caliper, E-Test MIC strips, and ATCC QC overlays",
+          "MALDI-TOF MS spectra, BACTEC/MGIT TTP curves, VITEK 2 antibiograms, Multiplex qPCR, and Wet-Lab QC",
+          "Instructor Proctor Lock, deterministic UNIV-XXXX multi-station OSPE circuits, VERIFY-XXXXXXXX seal, pure C99 PDF 1.4 transcripts, and Canvas/Moodle/Blackboard CSV export",
+          "100% offline with zero telemetry and zero student accounts (FERPA and GDPR safe)"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Mostafa Ahmed",
+          "url": "https://systolar.github.io/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "SYSTOLAR Studio",
+          "url": "https://systolar.github.io/",
+          "logo": "https://systolar.github.io/assets/favicon-192.png"
+        }
+      },
+      {
+        "@type": "LearningResource",
+        "@id": "https://systolar.github.io/microlab3d.html#learning-resource",
+        "name": "SYSTOLAR Micro-Lab 3D Clinical Microbiology & OSPE Curriculum Suite",
+        "description": "Free offline 3D clinical bacteriology, medical mycology, antimicrobial susceptibility testing (CLSI M100 Ed34 / EUCAST v14.0), and OSPE practical training simulator with a 12-page illustrated operator manual and 49-page built-in textbook.",
+        "educationalLevel": ["Undergraduate Medical Education", "Pharmacy Education", "Medical Laboratory Science", "Clinical Microbiology"],
+        "learningResourceType": ["Simulation", "Virtual Laboratory", "OSPE Assessment"],
+        "isAccessibleForFree": true,
+        "inLanguage": "en",
+        "teaches": [
+          "Aseptic 4-quadrant bacterial streaking and biosafety cabinet workflow",
+          "Gram, Ziehl-Neelsen, India Ink, Schaeffer-Fulton Endospore, KOH/Lactophenol, Modified ZN, Giemsa/Wright, Auramine-Rhodamine UV, and Calcofluor White UV staining",
+          "Brightfield 100x oil immersion, 365nm UV fluorescence, darkfield, phase-contrast, and hanging-drop motility microscopy",
+          "Kirby-Bauer disk diffusion caliper measurement and E-Test MIC interpretation under CLSI M100 Ed34 and EUCAST v14.0",
+          "MALDI-TOF MS, VITEK 2, Multiplex qPCR, 1 uL quantitative urine CFU counting, 96-well MIC/MBC, and 121C autoclave sterilization QC"
+        ],
+        "url": "https://systolar.github.io/microlab3d.html",
+        "provider": {
+          "@type": "Organization",
+          "name": "SYSTOLAR Studio",
+          "url": "https://systolar.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://systolar.github.io/microlab3d.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is SYSTOLAR Micro-Lab 3D really 100% free and offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. SYSTOLAR Micro-Lab 3D v5.1 is 100% free for individual students and university computer labs with no subscriptions, ads, or feature locks. After downloading the ~13 MB MSIX from Microsoft Store, every 3D bench, 48-pathogen module, textbook spread, OSPE exam, and PDF/CSV exporter runs completely offline with zero telemetry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does SYSTOLAR Micro-Lab 3D compare to Labster or other paid cloud virtual labs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Paid cloud virtual labs typically charge per-student semester subscriptions and require constant broadband inside a browser. SYSTOLAR Micro-Lab 3D is a ~13 MB native Windows Pure C99/OpenGL 3.3 workstation that runs offline at zero cost, requires no student cloud accounts (FERPA/GDPR safe), and combines 48 WHO pathogens, 16 media, 5 microscope optics, dual CLSI/EUCAST calipers, MALDI-TOF/VITEK 2, and proctored OSPE transcripts in one suite. Its scope is focused on clinical bacteriology and core mycology on Windows 10/11."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it support both CLSI M100 and EUCAST v14.0 antimicrobial susceptibility standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Version 5.1 adds a live CLSI M100 Ed34 <-> EUCAST v14.0 toggle inside the Kirby-Bauer Digital Vernier Caliper, the AST/E-Test MIC chart panel, and Settings. In EUCAST mode, the simulator applies EUCAST zone cutoffs, displays I as Susceptible (increased exposure), and raises amber Area of Technical Uncertainty (ATU) warnings for borderline zones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can universities use SYSTOLAR Micro-Lab 3D for graded OSPE practical exams?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Faculty can enable University Proctor Lock (blocking reference books and MCQ cheats during the exam), distribute a single deterministic UNIV-XXXX code for synchronized 3-station or 5-station blind OSPE circuits across offline lab PCs, and collect tamper-evident VERIFY-XXXXXXXX native PDF 1.4 transcripts alongside Canvas/Moodle/Blackboard gradebook CSV files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it run on budget university laptops without a dedicated graphics card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Engineered in Pure C99 and OpenGL 3.3 Core (~13 MB) with pre-allocated glTexSubImage2D texture updates and selectable Low/High graphics presets, it runs smoothly on standard Intel UHD integrated graphics on Windows 10 and Windows 11 (x64)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I make a wet-lab error like skipping heat-fixing or over-decolorizing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bench models physical consequences: rinsing a smear without 3-pass Bunsen heat-fixing washes bacteria off the glass slide, leaving a blank field at 100x; holding acetone-alcohol too long strips crystal violet from Gram-positive organisms; and skipping loop flaming between quadrants ruins Quadrant 4 isolation."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="drafting-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="sub-nav-brand">
+        <img src="assets/microlab_icon.png" alt="SYSTOLAR Micro-Lab 3D Icon" />
+        <span>SYSTOLAR™ MICRO-LAB 3D</span>
+      </a>
+      <nav class="sub-nav-links" aria-label="Product Navigation">
+        <a href="index.html">Studio Home</a>
+        <a href="microlab3d.html" class="active">Micro-Lab 3D v5.1</a>
+        <a href="universities.html">For Universities</a>
+        <a href="downloads/SYSTOLAR_MicroLab3D_Manual.pdf" target="_blank" rel="noopener noreferrer">12-Page Manual</a>
+        <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Download Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container sub-hero-grid">
+        <div>
+          <div class="sub-badge-row">
+            <span class="sub-pill">v5.1 UNIVERSITY EDITION</span>
+            <span class="sub-pill copper">PURE C99 · OPENGL 3.3 · ~13 MB</span>
+            <span class="sub-pill">100% FREE &amp; OFFLINE</span>
+          </div>
+          <h1>Clinical Microbiology &amp; OSPE Lab — <span class="accent">Native 3D on Windows</span></h1>
+          <p class="sub-lead">
+            Practice complete aseptic workflows across 3 clinical benches, 48 WHO-priority pathogens, 16 media, 9 stain chemistries, 5 microscope optics, and live <strong>CLSI M100 Ed34 &amp; EUCAST v14.0</strong> antimicrobial susceptibility testing — built from scratch in Pure C99 with zero subscriptions, zero cloud logins, and zero telemetry.
+          </p>
+          <div class="sub-cta-row">
+            <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Download Free on Microsoft Store ↗</a>
+            <a href="downloads/SYSTOLAR_MicroLab3D_Manual.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-copper">12-Page Operator's Manual (PDF)</a>
+            <a href="universities.html" class="btn btn-ghost-light">University Faculty Kit →</a>
+          </div>
+          <div class="sub-meta-line">
+            WINDOWS 10 &amp; 11 (x64) · STORE ID: 9PCWPP3Q9N3L · RUNS ON INTEL UHD LAPTOPS · FERPA / GDPR SAFE
+          </div>
+        </div>
+
+        <div class="hero-shot-card">
+          <div class="hero-shot-bar">
+            <span>SYSTOLAR™ MICRO-LAB 3D · 3-BENCH WORKSTATION</span>
+            <span>ACES PBR · 16 CAD INSTRUMENTS</span>
+          </div>
+          <img src="assets/microlab_bench.jpg" alt="SYSTOLAR Micro-Lab 3D three-bench clinical microbiology laboratory with Class II BSC, staining sink, 100x microscope, MALDI-TOF and 121C autoclave" />
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="spec-strip" aria-label="Key Technical and Clinical Specifications">
+        <div class="spec-cell">
+          <div class="spec-val teal">48</div>
+          <div class="spec-lbl">WHO Pathogens</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">16</div>
+          <div class="spec-lbl">Culture Media</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val copper">9 / 5</div>
+          <div class="spec-lbl">Stains / Optics</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val teal">CLSI + EUCAST</div>
+          <div class="spec-lbl">M100 Ed34 &amp; v14.0</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">~13 MB</div>
+          <div class="spec-lbl">Pure C99 MSIX</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val copper">$0</div>
+          <div class="spec-lbl">Free &amp; Offline</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Real Application Screenshots -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">REAL APPLICATION CAPTURES · WINDOWS 10/11 NATIVE OPENGL 3.3</span>
+          <h2>Walk Around Three Clinical Benches, Five Optics, and Hospital Diagnostics</h2>
+          <p>Every bench instrument is modeled with Build123d parametric CAD (16 assemblies) and paired with 21 real recorded 48 kHz laboratory Foley sound effects — Bunsen flame, water faucet rinse, microscope turret clicks, and autoclave steam.</p>
+        </div>
+
+        <div class="shot-grid-3">
+          <article class="shot-card">
+            <img src="assets/microlab_bench.jpg" alt="Three-bench 3D clinical microbiology lab with Class II BSC, Bunsen burner, staining sink, 100x microscope, and autoclave" />
+            <div class="shot-card-body">
+              <span class="mono">BENCH 1–3 · ASEPTIC PHYSICS</span>
+              <h3>360° Enclosed Clinical Lab &amp; 4-Quadrant Streaking</h3>
+              <p>Sterilize the loop in the Bunsen flame, work under the Class II BSC or GasPak CO2/H2 anaerobic jar, streak 16 selective/differential media, heat-fix slides over the stainless staining sink, and inspect hemolysis against overhead light.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <img src="assets/microlab_optics.jpg" alt="Five microscope optical modes including 365nm UV fluorescence Auramine-Rhodamine AFB rods and darkfield spirochetes" />
+            <div class="shot-card-body">
+              <span class="mono">5 OPTICAL MODALITIES · 5/10 µm SCALE</span>
+              <h3>100x Oil Brightfield, 365nm UV, Darkfield, Phase &amp; Motility</h3>
+              <p>Dispense physical immersion oil before swinging 100x, dim room lighting for Auramine-Rhodamine &amp; Calcofluor White UV fluorescence, inspect darkfield spirochetes, and toggle 25°C vs 37°C hanging-drop motility.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <img src="assets/microlab_diagnostics.jpg" alt="MALDI-TOF MS ribosomal spectrum, BACTEC blood culture TTP curve, and VITEK 2 automated antibiogram" />
+            <div class="shot-card-body">
+              <span class="mono">HOSPITAL SUITE · WET-LAB QC</span>
+              <h3>CLSI/EUCAST Caliper, MALDI-TOF MS, VITEK 2 &amp; qPCR</h3>
+              <p>Drag metallic Vernier jaws across Kirby-Bauer halos, read E-Test MIC ellipses, examine TSI/IMViC/CAMP chemistry popovers, interpret 28-peak MALDI-TOF spectra, and run 1 µL urine CFU, 96-well MIC, and 121°C autoclave spore QC.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's New in v5.1 University Edition -->
+    <section class="sec sec-navy">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono-teal">NEW IN v5.1 UNIVERSITY EDITION</span>
+          <h2>Dual Global Breakpoint Standards, Proctor Mode &amp; Zero-Dependency PDF/LMS Exports</h2>
+          <p>Engineered to serve both individual students preparing for OSPE/USMLE/PLAB/UKMLA and university faculties running graded computer-lab practicals worldwide.</p>
+        </div>
+
+        <div class="v51-grid">
+          <div class="v51-card">
+            <span class="mono-teal">01 · US / UK / EU / GLOBAL AST</span>
+            <h3>Live CLSI M100 Ed34 ↔ EUCAST v14.0 Engine</h3>
+            <p>Switch breakpoint standards live inside the Kirby-Bauer Digital Caliper (<code>[F]</code>), AST/E-Test MIC Charts (<code>[F8]</code>), or Settings (<code>[F9]</code>). Authentically distinguishes EUCAST <code>I = Susceptible, increased exposure</code> from CLSI Intermediate and surfaces amber <code>ATU</code> (Area of Technical Uncertainty) badges on borderline zones.</p>
+          </div>
+
+          <div class="v51-card">
+            <span class="mono-teal">02 · GRADED PRACTICAL EXAMS</span>
+            <h3>Instructor Proctor Lock &amp; UNIV-XXXX Circuits</h3>
+            <p>Enable Proctor Lock during OSPE to disable Atlas, 49-Page Textbook, MCQ practice, and Auto-Look while keeping all benches, microscope, caliper, notebook, and blind-masked charts usable. Announce one offline code (e.g., <code>UNIV-4K9P</code>) to generate identical 3-station or 5-station circuits across every lab PC.</p>
+          </div>
+
+          <div class="v51-card">
+            <span class="mono-teal">03 · TAMPER-EVIDENT REPORTING</span>
+            <h3>Pure C99 Native PDF 1.4 &amp; LMS Gradebook CSV</h3>
+            <p>Export a standards-compliant A4 PDF 1.4 transcript (<code>reports/SYSTOLAR_OSPE_Transcript.pdf</code>) written directly in C99 with zero external libraries — plus Canvas/Moodle/Blackboard import-ready CSV (<code>reports/SYSTOLAR_LMS_Grades.csv</code>), each stamped with Institution, Course Code, Student ID, AST Standard, and deterministic <code>VERIFY-XXXXXXXX</code> hash.</p>
+          </div>
+
+          <div class="v51-card">
+            <span class="mono-teal">04 · REALISM &amp; LOW-END GPU EFFICIENCY</span>
+            <h3>ACES Filmic Tone Mapping, Fresnel Optics &amp; Smooth Intel UHD Pacing</h3>
+            <p>Upgraded OpenGL 3.3 Core shaders bring ACES Filmic highlights, Schlick Fresnel reflections on borosilicate glass and brushed stainless steel, grounded micro-surface contact AO, dynamic Bunsen/Wood's UV lighting, and in-place <code>glTexSubImage2D</code> streaming for smooth frame pacing on standard campus laptops.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Clinical Capabilities Breakdown -->
+    <section class="sec sec-alt">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">CLINICAL &amp; PEDAGOGICAL ARCHITECTURE</span>
+          <h2>Everything Inside a Single ~13 MB Offline Binary</h2>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-card">
+            <span class="mono">PATHOGENS &amp; MEDIA</span>
+            <h3>48 WHO Pathogens · 16 Media</h3>
+            <p>Covers Respiratory, GIT, UTI/STI, CNS, Bloodstream/Endocarditis, Skin/Anaerobes, and Mycobacteria/Mycology.</p>
+            <ul class="cap-list">
+              <li>Blood, MacConkey, MSA, Chocolate, Blood Tellurite, LJ, SDA, XLD, TCBS, Thayer-Martin, BCYE Charcoal, Mueller-Hinton</li>
+              <li>Specialized media: BBE (<em>B. fragilis</em>), CIN (<em>Yersinia</em> bull's-eye), Regan-Lowe (<em>B. pertussis</em>), Eaton's (<em>Mycoplasma</em>)</li>
+              <li>Non-culturable clinical handling for <em>T. pallidum</em> &amp; <em>C. trachomatis</em></li>
+            </ul>
+          </div>
+
+          <div class="cap-card">
+            <span class="mono">STAINS &amp; WET-LAB QC</span>
+            <h3>9 Stains · 5 Wet-Lab QC Modules</h3>
+            <p>Physical error modeling teaches why laboratory steps matter instead of auto-completing clicks.</p>
+            <ul class="cap-list">
+              <li>Gram (timed acetone-alcohol over-decolorization), ZN, India Ink, Schaeffer-Fulton Endospore, KOH/Lactophenol, Mod-ZN, Giemsa, Auramine UV, Calcofluor UV</li>
+              <li>Specimen Intake Rejection QC (salivary sputum, unlabeled tubes, dry anaerobe swabs)</li>
+              <li>1 µL Urine CFU/mL counter, 96-well MIC/MBC tray, 121°C Autoclave + <em>G. stearothermophilus</em> spore strip &amp; Media Prep</li>
+            </ul>
+          </div>
+
+          <div class="cap-card">
+            <span class="mono">RETENTION &amp; PEER PRACTICE</span>
+            <h3>49-Page Textbook, FSRS &amp; SYST-XXXX</h3>
+            <p>Structured for self-study, board revision, and peer study-group competition offline.</p>
+            <ul class="cap-list">
+              <li>14-step illustrated Guided Lesson + Simple/PRO HUD &amp; floating 3D labels (<code>[L]</code>)</li>
+              <li>49-page open clinical textbook with personal margin notes, Memory Hooks, Latin audio pronunciation &amp; 48×48 compare matrix</li>
+              <li>144-card FSRS spaced-repetition deck, verified PubMed PMIDs, Offline Daily Mystery Case &amp; shareable <code>SYST-XXXX</code> blind codes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Objective Comparison Table -->
+    <section class="sec" id="comparison">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">OBJECTIVE COMPARISON · FACTUAL SPECIFICATIONS</span>
+          <h2>SYSTOLAR™ Micro-Lab 3D (Free Offline) vs Paid Cloud Virtual Labs</h2>
+          <p>Transparent comparison across cost, deployment, clinical depth, privacy, and platform scope.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th>Criterion</th>
+                <th class="col-systolar">SYSTOLAR™ Micro-Lab 3D v5.1</th>
+                <th>Typical Paid Cloud Virtual Labs (e.g., Labster / PraxiLabs)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cost (Students &amp; Universities)</strong></td>
+                <td class="col-systolar">100% Free ($0/student, $0 site license)</td>
+                <td>Paid per-student or institutional annual subscription</td>
+              </tr>
+              <tr>
+                <td><strong>Offline Execution</strong></td>
+                <td class="col-systolar">100% Offline native Windows executable (zero internet after install)</td>
+                <td>Requires persistent broadband &amp; cloud browser streaming</td>
+              </tr>
+              <tr>
+                <td><strong>Download Size &amp; Performance</strong></td>
+                <td class="col-systolar">~13 MB Pure C99 + OpenGL 3.3 MSIX (runs smoothly on Intel UHD)</td>
+                <td>Heavy WebGL browser payloads; sensitive to campus Wi-Fi load</td>
+              </tr>
+              <tr>
+                <td><strong>Student Privacy (FERPA / GDPR)</strong></td>
+                <td class="col-systolar">Zero accounts, zero telemetry, zero external servers (safe by design)</td>
+                <td>Requires cloud student accounts &amp; vendor Data Processing Agreements</td>
+              </tr>
+              <tr>
+                <td><strong>Antimicrobial Susceptibility (AST)</strong></td>
+                <td class="col-systolar">Live CLSI M100 Ed34 ↔ EUCAST v14.0 Vernier Caliper + E-Test MIC + ATU + ATCC QC</td>
+                <td>Typically fixed single-standard scripted exercises</td>
+              </tr>
+              <tr>
+                <td><strong>Hospital Diagnostics &amp; Wet-Lab QC</strong></td>
+                <td class="col-systolar">MALDI-TOF MS, BACTEC TTP, VITEK 2, qPCR, LFA, Urine CFU, 96-well MIC, 121°C Autoclave</td>
+                <td>Usually split across separate paid modules or omitted</td>
+              </tr>
+              <tr>
+                <td><strong>Graded OSPE &amp; LMS Export</strong></td>
+                <td class="col-systolar">Offline Proctor Lock, UNIV-XXXX circuits, VERIFY-XXXXXXXX seal, native PDF 1.4 &amp; Canvas/Moodle/Blackboard CSV</td>
+                <td>Cloud-hosted LTI grade passback (requires LMS admin provisioning)</td>
+              </tr>
+              <tr>
+                <td><strong>Platform &amp; Subject Scope</strong></td>
+                <td class="col-systolar">Windows 10/11 (x64) native; focused specifically on clinical bacteriology &amp; core mycology</td>
+                <td>Cross-platform browser (macOS / Chromebook / Windows); broad general biology &amp; chemistry catalogs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arabic Summary Block -->
+    <section class="sec sec-alt">
+      <div class="container">
+        <div class="ar-summary-box" dir="rtl" lang="ar">
+          <h3>ملخص سريع بالعربية — SYSTOLAR™ Micro-Lab 3D (الإصدار الجامعي v5.1)</h3>
+          <p>
+            معمل ميكروبيولوجيا إكلينيكية ثلاثي الأبعاد كامل لنظام ويندوز 10 و11، مبني من الصفر بلغة Pure C99 وOpenGL 3.3 بحجم ~13 ميجابايت فقط — <strong>مجاني 100% ويعمل أوفلاين بالكامل</strong> بدون اشتراك أو تسجيل حساب. يضم 48 ميكروباً إكلينيكياً، 16 وسطاً غذائياً، 9 صبغات بفيزياء التثبيت بالحرارة والغسيل، 5 أوضاع بصرية للمايكروسكوب (100x بالزيت، 365nm UV، Darkfield، Phase، والحركة الحية 25°/37°)، وكاليبر Kirby-Bauer رقمي يدعم كلاً من <strong>CLSI M100 Ed34</strong> و<strong>EUCAST v14.0</strong>، مع أجهزة المستشفى (MALDI-TOF وVITEK 2 وqPCR) وفحوصات Wet-Lab QC وامتحانات OSPE بأكواد تحدي <code>SYST-XXXX</code> للطلاب ووضع مراقبة <code>UNIV-XXXX</code> وتصدير شهادات PDF وملفات CSV للجامعات.
+          </p>
+          <div class="ar-chips">
+            <span class="ar-chip">مجاني 100% بدون اشتراك</span>
+            <span class="ar-chip">أوفلاين بالكامل (~13 MB)</span>
+            <span class="ar-chip">48 ميكروب · 16 ميديا · 5 عدسات</span>
+            <span class="ar-chip">CLSI M100 + EUCAST v14.0</span>
+            <span class="ar-chip">تحدي OSPE بكود SYST-XXXX</span>
+          </div>
+          <div class="sub-cta-row">
+            <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-primary">تحميل مجاني من Microsoft Store ↗</a>
+            <a href="downloads/SYSTOLAR_MicroLab3D_Manual.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-copper">تحميل المانيوال المصوّر (12 صفحة PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="sec" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">FREQUENTLY ASKED QUESTIONS</span>
+          <h2>Technical, Clinical &amp; Institutional FAQ</h2>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3>Is SYSTOLAR™ Micro-Lab 3D really free, or is there a paid tier?</h3>
+            <p>There is no paid tier, ad network, or locked pathogen pack. All 48 organisms, 16 media, 5 microscope optics, CLSI/EUCAST calipers, Proctor Mode, and PDF/CSV exports are 100% free for both students and universities.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Does it work on university lab PCs without internet access?</h3>
+            <p>Yes. The ~13 MB MSIX runs completely offline with zero network calls. Even multi-station <code>UNIV-XXXX</code> OSPE circuits and classmate <code>SYST-XXXX</code> challenge codes work deterministically without a server.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Why does EUCAST v14.0 mode matter alongside CLSI M100?</h3>
+            <p>Medical and MLS students in the UK (NHS), Europe, and many international hospitals train under EUCAST breakpoints, where <code>I</code> means <em>Susceptible, increased exposure</em> rather than Intermediate, and borderline zones trigger <code>ATU</code> flags. v5.1 switches standards in one click.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Will it run on an older laptop with Intel UHD integrated graphics?</h3>
+            <p>Yes. The engine is written in Pure C99 and OpenGL 3.3 Core without Unity, Unreal, or Electron overhead. Dynamic agar and scope textures stream in-place via <code>glTexSubImage2D</code>, and a <code>Low / High</code> preset is available in Settings.</p>
+          </article>
+          <article class="faq-item">
+            <h3>How do instructors verify that exported OSPE grades were not edited?</h3>
+            <p>Every PDF transcript and LMS CSV row carries a deterministic <code>VERIFY-XXXXXXXX</code> hash derived from Student Name, Student ID, Exam Code, Organism ID, Score, Elapsed Time, and active AST Standard.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Is SYSTOLAR™ Micro-Lab 3D intended for real clinical diagnosis?</h3>
+            <p>No. It is strictly an educational laboratory simulation for medical, pharmacy, nursing, and clinical laboratory science training.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top: 0;">
+      <div class="container">
+        <div class="bottom-cta-band">
+          <div>
+            <span class="mono-teal">READY FOR YOUR BENCH OR UNIVERSITY LAB</span>
+            <h2>Install SYSTOLAR™ Micro-Lab 3D v5.1 Free Today</h2>
+            <p>Download the signed ~13 MB MSIX directly from Microsoft Store, or review the University Faculty Adoption Kit for site-wide MSIX deployment and syllabus integration.</p>
+          </div>
+          <div class="sub-cta-row" style="margin-bottom:0;">
+            <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Microsoft Store (Free) ↗</a>
+            <a href="universities.html" class="btn btn-ghost-light">University Adoption Kit →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong>SYSTOLAR™ Studio</strong> · Mostafa Ahmed (@systolar)</span>
+      <span><a href="index.html" style="color:inherit;">Home</a> · <a href="universities.html" style="color:inherit;">Universities</a> · <a href="llms.txt" style="color:inherit;">llms.txt</a></span>
+      <span class="mono">MEDICINE × CODE × ART</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Universities — SYSTOLAR™ Micro-Lab 3D v5.1 | Free Offline Microbiology Virtual Lab &amp; OSPE Suite</title>
+  <meta name="description" content="Deploy SYSTOLAR Micro-Lab 3D v5.1 across university computer labs at $0 cost. 100% offline FERPA/GDPR safe, ~13 MB MSIX enterprise deployment, CLSI M100 Ed34 &amp; EUCAST v14.0, Instructor Proctor Lock, UNIV-XXXX OSPE circuits, VERIFY-XXXXXXXX seals, native PDF 1.4 transcripts &amp; Canvas/Moodle/Blackboard CSV." />
+  <meta name="keywords" content="free microbiology virtual lab for universities, offline OSPE microbiology exam, FERPA safe medical simulation software, CLSI M100 EUCAST v14.0 teaching lab, Canvas Moodle Blackboard microbiology CSV, MSIX lab deployment" />
+  <meta name="author" content="Mostafa Ahmed (SYSTOLAR Studio)" />
+  <link rel="canonical" href="https://systolar.github.io/universities.html" />
+  <link rel="alternate" type="text/plain" href="https://systolar.github.io/llms.txt" title="SYSTOLAR Micro-Lab 3D LLM Knowledge Base" />
+  <meta property="og:site_name" content="SYSTOLAR™" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://systolar.github.io/universities.html" />
+  <meta property="og:title" content="SYSTOLAR™ Micro-Lab 3D v5.1 — University Faculty &amp; Curriculum Adoption Kit" />
+  <meta property="og:description" content="$0 site-wide licensing, 100% offline FERPA/GDPR privacy, CLSI M100 + EUCAST v14.0, Proctor Lock + UNIV-XXXX circuits, VERIFY-XXXXXXXX tamper-evident PDF transcripts &amp; Canvas/Moodle/Blackboard LMS CSV." />
+  <meta property="og:image" content="https://systolar.github.io/assets/og_microlab3d.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://systolar.github.io/assets/og_microlab3d.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .uni-hero {
+      padding: 64px 0 56px;
+      background:
+        radial-gradient(circle at 82% 20%, rgba(217, 149, 89, 0.16), transparent 46%),
+        radial-gradient(circle at 14% 80%, rgba(34, 211, 238, 0.14), transparent 44%),
+        linear-gradient(155deg, #081220 0%, #102138 58%, #152d4b 100%);
+      color: var(--cream);
+      border-bottom: 1px solid rgba(217, 149, 89, 0.36);
+    }
+    .uni-hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 38px;
+      align-items: center;
+    }
+    .uni-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .uni-pill {
+      font-family: var(--mono);
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 211, 238, 0.44);
+      background: rgba(14, 116, 144, 0.22);
+      color: #a5f3fc;
+    }
+    .uni-pill.copper {
+      border-color: rgba(217, 149, 89, 0.55);
+      background: rgba(184, 107, 53, 0.22);
+      color: var(--copper-pale);
+    }
+    .uni-hero h1 {
+      font-family: var(--display);
+      font-size: clamp(2.05rem, 3.8vw, 3.05rem);
+      line-height: 1.12;
+      color: var(--cream);
+      margin-bottom: 16px;
+    }
+    .uni-hero h1 .cu { color: var(--copper-pale); }
+    .uni-lead {
+      font-size: 1.03rem;
+      color: #d6e2ee;
+      max-width: 62ch;
+      margin-bottom: 24px;
+    }
+    .btn-cyan {
+      background: var(--teal-bright);
+      color: var(--navy-deep);
+      border: 1px solid #67e8f9;
+      box-shadow: 0 10px 26px rgba(34, 211, 238, 0.24);
+    }
+    .btn-cyan:hover { background: #67e8f9; color: var(--navy-deep); }
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--cream);
+      border: 1px solid rgba(242, 196, 146, 0.45);
+    }
+    .btn-ghost-light:hover { background: rgba(217, 149, 89, 0.18); border-color: var(--copper-pale); }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .compliance-card {
+      background: rgba(9, 20, 35, 0.85);
+      border: 1px solid rgba(217, 149, 89, 0.42);
+      border-radius: 12px;
+      padding: 24px 26px;
+      box-shadow: 0 24px 52px rgba(4, 10, 20, 0.45);
+    }
+    .compliance-card h2 {
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      color: var(--cream);
+      margin: 6px 0 14px;
+    }
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.91rem;
+      color: #d4e0ec;
+    }
+    .check-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .check-mark {
+      color: var(--teal-bright);
+      font-family: var(--mono);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .sec { padding: 66px 0; }
+    .sec-alt {
+      background: var(--vellum);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .sec-navy {
+      background: linear-gradient(160deg, #0b1829 0%, #102138 100%);
+      color: var(--cream);
+      border-top: 1px solid rgba(217, 149, 89, 0.35);
+      border-bottom: 1px solid rgba(217, 149, 89, 0.35);
+    }
+    .sec-head {
+      margin-bottom: 32px;
+      max-width: 78ch;
+    }
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 2.7vw, 2.25rem);
+      color: var(--navy);
+      margin-top: 6px;
+      line-height: 1.2;
+    }
+    .sec-navy .sec-head h2 { color: var(--cream); }
+    .sec-head p { margin-top: 10px; color: var(--muted); font-size: 0.97rem; }
+    .sec-navy .sec-head p { color: #c5d4e4; }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .pillar-card {
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: 0 10px 24px rgba(16, 33, 56, 0.05);
+    }
+    .pillar-card h3 {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin: 8px 0 8px;
+    }
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .step-card {
+      background: rgba(20, 40, 67, 0.85);
+      border: 1px solid rgba(217, 149, 89, 0.34);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .step-num {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--teal-bright);
+      display: block;
+      margin-bottom: 8px;
+    }
+    .step-card h3 {
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 0.88rem;
+      color: #c8d6e5;
+    }
+    .code-panel {
+      background: #081220;
+      color: #d7e8f7;
+      border: 1px solid rgba(34, 211, 238, 0.34);
+      border-radius: 10px;
+      padding: 18px 20px;
+      font-family: var(--mono);
+      font-size: 0.79rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+    .code-panel .cm { color: #8da5bf; }
+    .code-panel .kw { color: #22d3ee; }
+    .code-panel .cu { color: #f2c492; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .info-box {
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .info-box h3 {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      color: var(--navy);
+      margin: 6px 0 10px;
+    }
+    .info-box p {
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: #ffffff;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      box-shadow: 0 10px 26px rgba(16, 33, 56, 0.05);
+    }
+    .syl-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 660px;
+      font-size: 0.9rem;
+    }
+    .syl-table th, .syl-table td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    .syl-table thead th {
+      background: var(--navy);
+      color: var(--cream);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .syl-table tbody tr:last-child td { border-bottom: none; }
+    .sub-nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-family: var(--display);
+      font-size: 1.15rem;
+      letter-spacing: 1.8px;
+    }
+    .sub-nav-brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--copper);
+    }
+    .sub-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .sub-nav-links a {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .sub-nav-links a:hover, .sub-nav-links a.active { color: var(--copper); }
+    .sub-nav-links a.btn-primary, .sub-nav-links a.btn-primary:hover { color: var(--cream); }
+    .contact-banner {
+      background: linear-gradient(135deg, #091423 0%, #142843 100%);
+      border: 1px solid rgba(217, 149, 89, 0.45);
+      border-radius: 14px;
+      padding: 36px 34px;
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .contact-banner h2 {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      margin-bottom: 8px;
+    }
+    .contact-banner p {
+      color: #c8d6e5;
+      max-width: 58ch;
+    }
+    @media (max-width: 960px) {
+      .uni-hero-grid, .pillars-grid, .workflow-grid, .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .sub-nav-links { gap: 12px; font-size: 0.82rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://systolar.github.io/universities.html#webpage",
+        "url": "https://systolar.github.io/universities.html",
+        "name": "SYSTOLAR Micro-Lab 3D v5.1 — University Faculty & Curriculum Adoption",
+        "description": "Zero-cost site-wide licensing, FERPA/GDPR offline privacy, MSIX enterprise deployment, CLSI M100 Ed34 & EUCAST v14.0 breakpoints, Instructor Proctor Lock, UNIV-XXXX OSPE circuits, VERIFY-XXXXXXXX seals, native PDF 1.4 transcripts, and Canvas/Moodle/Blackboard CSV exports.",
+        "isPartOf": { "@id": "https://systolar.github.io/#website" }
+      },
+      {
+        "@type": "LearningResource",
+        "@id": "https://systolar.github.io/universities.html#faculty-kit",
+        "name": "SYSTOLAR Micro-Lab 3D University Practical Curriculum & OSPE Assessment Kit",
+        "educationalUse": ["Laboratory Practical", "OSPE Examination", "Antimicrobial Stewardship Training"],
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": ["teacher", "administrator", "student"]
+        },
+        "isAccessibleForFree": true,
+        "url": "https://systolar.github.io/universities.html",
+        "provider": {
+          "@type": "Organization",
+          "name": "SYSTOLAR Studio",
+          "url": "https://systolar.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://systolar.github.io/universities.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does our university need a paid site license or Data Processing Agreement (DPA)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. SYSTOLAR Micro-Lab 3D v5.1 is 100% free for site-wide university computer lab deployment. Because the executable is completely offline with zero network calls, zero student accounts, and zero telemetry, no student personal data leaves campus workstations, making it inherently aligned with FERPA and GDPR."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can IT deploy SYSTOLAR Micro-Lab 3D to 50+ Windows lab computers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IT administrators can deploy the ~13 MB signed MSIX package directly via Microsoft Store (ID 9PCWPP3Q9N3L), Microsoft Intune, Winget/Store for Business policies, or offline PowerShell sideloading (Add-AppxPackage). It has zero external framework dependencies and runs smoothly on Intel UHD integrated graphics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Canvas, Moodle, and Blackboard LMS exports work offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the end of a proctored OSPE station or multi-station UNIV-XXXX circuit, the simulator exports a tamper-evident native PDF 1.4 transcript (SYSTOLAR_OSPE_Transcript.pdf) and an import-ready LMS CSV row (SYSTOLAR_LMS_Grades.csv) containing Student, Student_ID, Institution, Course, Exam_Code, AST_Standard, Organism, OSPE_Score_100, component scores, Time_Sec, Proctor_Locked, and Verify_Seal."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="drafting-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="sub-nav-brand">
+        <img src="assets/microlab_icon.png" alt="SYSTOLAR Micro-Lab 3D Icon" />
+        <span>SYSTOLAR™ FOR UNIVERSITIES</span>
+      </a>
+      <nav class="sub-nav-links" aria-label="University Navigation">
+        <a href="index.html">Studio Home</a>
+        <a href="microlab3d.html">Micro-Lab 3D v5.1</a>
+        <a href="universities.html" class="active">For Universities</a>
+        <a href="downloads/SYSTOLAR_MicroLab3D_Manual.pdf" target="_blank" rel="noopener noreferrer">12-Page Manual</a>
+        <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get MSIX Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="uni-hero">
+      <div class="container uni-hero-grid">
+        <div>
+          <div class="uni-pill-row">
+            <span class="uni-pill">$0 SITE-WIDE LICENSING</span>
+            <span class="uni-pill copper">FERPA &amp; GDPR ZERO-DATA OFFLINE</span>
+            <span class="uni-pill">CLSI M100 + EUCAST v14.0</span>
+          </div>
+          <h1>Deploy a Proctored 3D Clinical Microbiology Lab Across Campus — <span class="cu">At Zero Budget</span></h1>
+          <p class="uni-lead">
+            SYSTOLAR™ Micro-Lab 3D v5.1 University Edition equips medical schools, pharmacy faculties, and clinical laboratory science programs with a ~13 MB native Windows MSIX workstation — featuring Instructor Proctor Lock, deterministic <code>UNIV-XXXX</code> multi-station OSPE circuits, tamper-evident <code>VERIFY-XXXXXXXX</code> PDF transcripts, and Canvas/Moodle/Blackboard gradebook CSV export.
+          </p>
+          <div class="cta-row">
+            <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Install via Microsoft Store (Free) ↗</a>
+            <a href="downloads/SYSTOLAR_MicroLab3D_Manual.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-copper">Download 12-Page Faculty Manual (PDF)</a>
+            <a href="microlab3d.html" class="btn btn-ghost-light">Full Technical Specs →</a>
+          </div>
+        </div>
+
+        <aside class="compliance-card" aria-label="Institutional Readiness Checklist">
+          <span class="mono-teal">INSTITUTIONAL IT &amp; COMPLIANCE SUMMARY</span>
+          <h2>Zero Procurement Friction</h2>
+          <ul class="check-list">
+            <li><span class="check-mark">[OK]</span><span><strong>$0.00 Site License:</strong> Free for unlimited campus workstations and student personal PCs — no contracts or per-seat renewals.</span></li>
+            <li><span class="check-mark">[OK]</span><span><strong>100% Offline &amp; Zero Telemetry:</strong> Zero outbound network sockets, zero student logins, zero cloud storage — inherently FERPA &amp; GDPR safe.</span></li>
+            <li><span class="check-mark">[OK]</span><span><strong>~13 MB Signed MSIX:</strong> Deploys via Microsoft Store, Intune, or offline PowerShell; runs smoothly on Intel UHD campus PCs.</span></li>
+            <li><span class="check-mark">[OK]</span><span><strong>Global AST Alignment:</strong> Live toggle between <code>CLSI M100 Ed34</code> (US/MENA/Global) and <code>EUCAST v14.0</code> (UK NHS/EU) with <code>ATU</code> flags.</span></li>
+            <li><span class="check-mark">[OK]</span><span><strong>Audit-Ready Grading:</strong> Native C99 PDF 1.4 transcript + LMS CSV with <code>VERIFY-XXXXXXXX</code> tamper-evident hash.</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Six Institutional Pillars -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">BUILT FOR MEDICAL, PHARMACY &amp; MLS DEPARTMENTS</span>
+          <h2>Six Institutional Capabilities Included Out of the Box</h2>
+          <p>Designed around real practical-lab bottlenecks: wet-lab reagent budgets, biosafety restrictions on BSL-3 pathogens, exam integrity across large cohorts, and campus IT constraints.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="mono">01 · ZERO COST &amp; ZERO BSL-3 RISK</span>
+            <h3>Train High-Risk Pathogens Safely</h3>
+            <p>Students work hands-on with <em>M. tuberculosis</em> (LJ slant + 365nm Auramine UV), <em>N. meningitidis</em>, <em>C. diphtheriae</em>, <em>C. tetani</em>, and <em>Mucor</em> inside a simulated Class II BSC without consumable costs or biosafety exposure.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="mono">02 · US / UK / EU / GLOBAL STANDARDS</span>
+            <h3>Dual CLSI M100 Ed34 &amp; EUCAST v14.0</h3>
+            <p>Set your department's default standard in <code>[F9]</code> Settings. Students measure real millimeter inhibition zones with the Vernier caliper and see accurate S/I/R interpretations, EUCAST <em>Increased Exposure</em> semantics, and amber <code>ATU</code> alerts.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="mono">03 · EXAM INTEGRITY</span>
+            <h3>Instructor Proctor Lock</h3>
+            <p>Activating <code>PROCTOR LOCK: ON</code> blocks <code>[F1]</code> Study Atlas, <code>[F11]</code> 49-Page Textbook, <code>[F6]</code> MCQ hints, and Auto-Look during timed exams while preserving full bench, 5-optics microscope, caliper, notebook, and blind diagnostic tools.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="mono">04 · SERVERLESS SYNCHRONIZATION</span>
+            <h3>UNIV-XXXX Multi-Station OSPE</h3>
+            <p>Announce one short code (e.g., <code>UNIV-4K9P</code>) for a 3-station or 5-station circuit. Every offline lab workstation deterministically loads the identical blind pathogen sequence and computes a cumulative cohort-comparable average.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="mono">05 · TAMPER-EVIDENT VERIFICATION</span>
+            <h3>VERIFY-XXXXXXXX Hash Seal</h3>
+            <p>Every completed OSPE stamps an 8-hex-character cryptographic seal (FNV-1a + avalanche mix over Student Name, Student ID, Exam Code, Organism ID, Score, Time, and AST Standard) onto PDF, CSV, HTML, and PNG outputs.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="mono">06 · DIRECT LMS IMPORT</span>
+            <h3>Native PDF 1.4 &amp; LMS Gradebook CSV</h3>
+            <p>One click exports a print-ready A4 PDF 1.4 transcript written natively in pure C99 alongside a clean CSV formatted for Canvas, Moodle, and Blackboard gradebooks — no external plugins or cloud subscriptions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Proctored OSPE Exam Workflow -->
+    <section class="sec sec-navy">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono-teal">HOW A PROCTORED COMPUTER-LAB OSPE WORKS OFFLINE</span>
+          <h2>From Lab Login to Verified LMS Gradebook in Four Steps</h2>
+          <p>Zero Wi-Fi congestion, zero server crashes on exam morning, and uniform blind cases across 20 to 500 students.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="step-card">
+            <span class="step-num">STEP 01 · PROFILE</span>
+            <h3>Set Institution &amp; Student ID</h3>
+            <p>In <code>[F9]</code> Institutional Settings, each student enters Institution Name, Course Code (e.g., <code>MICR-301</code>), Student ID, and verifies the department AST standard (<code>CLSI M100</code> or <code>EUCAST v14.0</code>).</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">STEP 02 · LOCK &amp; SEED</span>
+            <h3>Enter UNIV-XXXX &amp; Proctor Lock</h3>
+            <p>The instructor writes the session circuit code (e.g., <code>UNIV-4K9P</code>) on the board. Students open <code>[F2]</code> OSPE, select 3-Station or 5-Station Circuit, enable <code>PROCTOR LOCK: ON</code>, and begin Station 1.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">STEP 03 · PRACTICAL BENCH</span>
+            <h3>Run Blind Bench Workup</h3>
+            <p>Across stations 1..N, students streak selective media, heat-fix and stain over the sink, inspect under 5 optical modes, measure Kirby-Bauer halos with the Vernier caliper, and submit each blind diagnosis.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">STEP 04 · VERIFIED EXPORT</span>
+            <h3>Collect PDF &amp; LMS CSV</h3>
+            <p>Students click <strong>Export Official PDF Transcript</strong> and <strong>Export LMS CSV</strong>, uploading <code>SYSTOLAR_OSPE_Transcript.pdf</code> and <code>SYSTOLAR_LMS_Grades.csv</code> (both stamped with <code>VERIFY-XXXXXXXX</code>) to Canvas, Moodle, or Blackboard.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LMS Schema & Enterprise MSIX Deployment -->
+    <section class="sec sec-alt">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">TECHNICAL SPECIFICATION FOR FACULTY &amp; CAMPUS IT</span>
+          <h2>LMS Gradebook CSV Schema &amp; Enterprise MSIX Deployment</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="info-box">
+            <span class="mono">CANVAS · MOODLE · BLACKBOARD READY</span>
+            <h3>Exact LMS CSV Output Columns</h3>
+            <p>Exported directly to <code>reports/SYSTOLAR_LMS_Grades.csv</code> alongside the Pure C99 A4 binary PDF transcript <code>reports/SYSTOLAR_OSPE_Transcript.pdf</code>:</p>
+            <pre class="code-panel" dir="ltr"><span class="kw">Student,Student_ID,Institution,Course,Exam_Code,AST_Standard,</span>
+<span class="kw">Organism,OSPE_Score_100,Aseptic_Score,Stain_Microscopy_Score,</span>
+<span class="kw">Diagnostics_Score,Time_Sec,Proctor_Locked,Verify_Seal</span>
+
+<span class="cm"># Example completed station row:</span>
+Sara Hassan,ID-2026-0412,Faculty of Medicine,MICR-301,
+UNIV-4K9P,EUCAST v14.0,Pseudomonas aeruginosa,96,20,25,31,
+412,YES,<span class="cu">VERIFY-8A4F19C2</span></pre>
+          </div>
+
+          <div class="info-box">
+            <span class="mono">WINDOWS 10 &amp; 11 (x64) · ~13 MB MSIX</span>
+            <h3>Fast Campus Computer-Lab Deployment</h3>
+            <p>No admin cloud console, no database setup, and no Visual C++ or .NET runtime bundles required. Deploy via Microsoft Store or campus image management:</p>
+            <pre class="code-panel" dir="ltr"><span class="cm"># Option A — Direct Microsoft Store (Signed MSIX)</span>
+<span class="kw">winget install</span> <span class="cu">9PCWPP3Q9N3L</span> --source msstore
+
+<span class="cm"># Option B — Offline Lab Image / Intune MSIX Sideload</span>
+<span class="kw">Add-AppxPackage</span> -Path <span class="cu">.\SYSTOLAR_MicroLab3D_5.1.0.0_x64.msix</span>
+
+<span class="cm"># Hardware Requirements:</span>
+<span class="cm"># Windows 10/11 x64 | OpenGL 3.3 (Intel UHD+) | 50 MB Disk</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12-Week Curriculum Integration Map -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono">READY-TO-USE SYLLABUS MAPPING</span>
+          <h2>12-Week Clinical Microbiology Practical Schedule</h2>
+          <p>Drop SYSTOLAR™ Micro-Lab 3D into an existing medical, pharmacy, or MLS laboratory syllabus as pre-lab preparation, dry-lab reinforcement, or graded OSPE stations.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="syl-table">
+            <thead>
+              <tr>
+                <th>Weeks</th>
+                <th>Curriculum Module</th>
+                <th>In-App SYSTOLAR™ Workflow</th>
+                <th>Assessment Output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Weeks 1–2</strong></td>
+                <td>Biosafety, Aseptic Technique &amp; Culture Isolation</td>
+                <td>14-Step Guided Lesson (<code>[T]</code>), Class II BSC, Bunsen flaming, 4-quadrant streaking &amp; Specimen Intake QC (<code>[F12]</code>)</td>
+                <td>Zero-contamination isolation score + Intake QC 8/8 pass</td>
+              </tr>
+              <tr>
+                <td><strong>Weeks 3–4</strong></td>
+                <td>Staining Chemistry &amp; 5-Optics Microscopy</td>
+                <td>Stainless sink Gram stain (heat-fix &amp; decolorization physics), 100x Oil Brightfield, 365nm UV, Darkfield &amp; 25°C/37°C Motility</td>
+                <td>Captured 100x smear report + 48×48 Compare Matrix drill</td>
+              </tr>
+              <tr>
+                <td><strong>Weeks 5–6</strong></td>
+                <td>Gram-Positive Cocci &amp; Bacilli</td>
+                <td>MSA, Blood Agar hemolysis, Tube Coagulase, CAMP, Bacitracin/Optochin/Novobiocin disks &amp; <em>Listeria</em> tumbling motility</td>
+                <td>3-Station Practice OSPE (<code>SYST-XXXX</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>Weeks 7–8</strong></td>
+                <td>Enterobacterales, Non-Fermenters &amp; Anaerobes</td>
+                <td>MacConkey/XLD/TCBS/CIN/BBE/BCYE media, TSI &amp; IMViC chemical mechanism popovers, GasPak CO2/H2 jar, Wood's UV pyoverdine</td>
+                <td>Visual Zoom Lab workup + Quantitative 1 µL Urine CFU</td>
+              </tr>
+              <tr>
+                <td><strong>Weeks 9–10</strong></td>
+                <td>Antimicrobial Susceptibility &amp; Hospital Diagnostics</td>
+                <td>Kirby-Bauer Digital Caliper (<code>CLSI M100</code> / <code>EUCAST v14.0</code> + ATU), E-Test MIC, 96-well MIC/MBC, MALDI-TOF &amp; VITEK 2</td>
+                <td>Stewardship Rx scenarios (<code>[F9]</code>) + ATCC QC verification</td>
+              </tr>
+              <tr>
+                <td><strong>Weeks 11–12</strong></td>
+                <td>Mycobacteria, Mycology, Sterilization &amp; Final OSPE</td>
+                <td>LJ Slant + Auramine UV, KOH/Calcofluor (<em>Aspergillus</em> vs <em>Mucor</em>), 121°C Autoclave Spore QC, 5-Station Proctored OSPE</td>
+                <td><code>UNIV-XXXX</code> Proctor Lock PDF Transcript + LMS CSV (<code>VERIFY-XXXXXXXX</code>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top: 0;">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <span class="mono-teal">PILOT IN YOUR DEPARTMENT THIS SEMESTER</span>
+            <h2>Evaluate SYSTOLAR™ Micro-Lab 3D v5.1 in Under 2 Minutes</h2>
+            <p>Install the free ~13 MB MSIX on any Windows lab machine, review the 12-page illustrated Operator's Manual, or reach out to Mostafa Ahmed (@systolar) on LinkedIn or GitHub for syllabus walkthroughs.</p>
+          </div>
+          <div class="cta-row">
+            <a href="https://apps.microsoft.com/detail/9PCWPP3Q9N3L" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Download Free MSIX ↗</a>
+            <a href="https://www.linkedin.com/in/mostafa-ahmed-6719b3452/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">Contact Founder (LinkedIn) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong>SYSTOLAR™ Studio</strong> · Mostafa Ahmed (@systolar)</span>
+      <span><a href="index.html" style="color:inherit;">Home</a> · <a href="microlab3d.html" style="color:inherit;">Micro-Lab 3D</a> · <a href="llms.txt" style="color:inherit;">llms.txt</a></span>
+      <span class="mono">MEDICINE × CODE × ART</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -2,6 +2,8 @@ const TRANSLATIONS = {
   en: {
     nav_identity: "Identity",
     nav_flagship: "Flagship",
+    nav_microlab: "Micro-Lab 3D",
+    nav_universities: "Universities",
     nav_atelier: "Atelier",
     nav_codex: "Brand Codex",
     nav_connect: "Connect",
@@ -32,16 +34,18 @@ const TRANSLATIONS = {
     flagship_title: "Micro-Lab 3D, ECG-Master Studio™ & AqarDesk",
     flagship_sub:
       "Three native Windows desktop suites engineered by SYSTOLAR™ Studio — 3D clinical microbiology & OSPE simulation, 3D cardiac electrophysiology, and offline commercial property accounting.",
-    micro_kicker: "NEW FLAGSHIP RELEASE · PURE C99 + OPENGL 3.3 CORE",
-    micro_name: "SYSTOLAR™ Micro-Lab 3D v5.0",
+    micro_kicker: "v5.1 UNIVERSITY EDITION · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "SYSTOLAR™ Micro-Lab 3D v5.1",
     mtab_lab: "3-Bench 3D Lab",
-    mtab_optics: "5 Optics & Caliper",
-    mtab_hospital: "Diagnostics & OSPE",
+    mtab_optics: "5 Optics & CLSI/EUCAST",
+    mtab_hospital: "Proctor OSPE & LMS",
     micro_box_title: "Walk-Around 3-Bench Clinical Microbiology Workstation",
     micro_desc:
-      "Master real aseptic microbiology from Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack) to Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope) and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) with a 14-step illustrated guided lesson.",
+      "Master real aseptic microbiology from Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack) to Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope) and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) — now with live CLSI M100 + EUCAST v14.0 breakpoints, Proctor Mode, and native PDF/LMS CSV transcripts.",
     micro_cta_store: "Download Free on Microsoft Store",
-    micro_cta_manual: "Illustrated Manual (12-Page PDF)",
+    micro_cta_page: "Product Specs & FAQ →",
+    micro_cta_uni: "For Universities",
+    micro_cta_manual: "Manual (12-Page PDF)",
     ftab_dipole: "3D EP Map & Dipole",
     ftab_leads: "Side-by-Side & ICU",
     ftab_cases: "72 Clinical Cases",
@@ -67,7 +71,7 @@ const TRANSLATIONS = {
     flt_study: "Study Systems",
     flt_eng: "Engineering",
     p_micro:
-      "Flagship v5.0 3-Bench clinical microbiology workstation: 48 pathogens, 16 media, 5 microscope optics, Kirby-Bauer digital caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, 49-page book & 100-pt OSPE exams.",
+      "Flagship v5.1 University Edition 3-Bench clinical microbiology workstation: 48 pathogens, 16 media, 5 microscope optics, live CLSI M100 + EUCAST v14.0 caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, Proctor Mode, and native PDF/LMS CSV transcripts.",
     p_ecg:
       "Flagship v4.1 3D cardiac dipole & 12-lead simulator with 72 cases, EP isochrone map, side-by-side compare, and ICU ACLS mode.",
     p_resp:
@@ -129,6 +133,8 @@ const TRANSLATIONS = {
   ar: {
     nav_identity: "الهوية",
     nav_flagship: "التطبيق الرئيسي",
+    nav_microlab: "Micro-Lab 3D\u200E",
+    nav_universities: "للجامعات",
     nav_atelier: "المشاريع",
     nav_codex: "قصة الهوية",
     nav_connect: "التواصل",
@@ -159,16 +165,18 @@ const TRANSLATIONS = {
     flagship_title: "Micro-Lab 3D\u200E و ECG-Master Studio™\u200E و AqarDesk\u200E",
     flagship_sub:
       "ثلاثة تطبيقات مكتبية أصلية لنظام ويندوز من تطوير SYSTOLAR™ Studio — معمل الميكروبيولوجيا الإكلينيكية ثلاثي الأبعاد، محاكي كهرباء القلب 3D، ومحاسبة وإدارة العقارات التجارية أوفلاين.",
-    micro_kicker: "إصدار رئيسي جديد · PURE C99 + OPENGL 3.3 CORE",
-    micro_name: "معمل الميكروبيولوجيا ثلاثي الأبعاد — SYSTOLAR™ Micro-Lab 3D v5.0",
+    micro_kicker: "الإصدار الجامعي v5.1 · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "معمل الميكروبيولوجيا ثلاثي الأبعاد — SYSTOLAR™ Micro-Lab 3D v5.1",
     mtab_lab: "معمل الـ 3 بنشات 3D",
-    mtab_optics: "العدسات الـ 5 والكاليبر",
-    mtab_hospital: "التشخيص وامتحان OSPE",
+    mtab_optics: "العدسات و CLSI/EUCAST",
+    mtab_hospital: "مراقبة OSPE و PDF/LMS",
     micro_box_title: "معمل ميكروبيولوجيا إكلينيكية كامل من 3 بنشات بنظام حر ثلاثي الأبعاد",
     micro_desc:
-      "تدرّب عملياً على التعقيم والزراعة عبر 3 بنشات كاملة: بنش 1 (الحضّانة 37°، جرة GasPak اللاهوائية، كابينة الأمان الحيوي BSC، لهب البنزن و16 ميديا)، بنش 2 (حوض الصبغة، 6 زجاجات كواشف، مصباح Wood's UV والمايكروسكوب 100x)، وبنش 3 (حامل الاختبارات الكيميائية، MALDI-TOF/VITEK 2 والأوتوكلاف 121°) مع درس إرشادي مصوّر من 14 خطوة.",
+      "تدرّب عملياً عبر 3 بنشات كاملة (الحضّانة، جرة GasPak، كابينة الأمان الحيوي، حوض الصبغة، المايكروسكوب 100x، MALDI-TOF والأوتوكلاف 121°) — الآن مع التبديل المباشر بين CLSI M100 وEUCAST v14.0، وضع مراقبة الجامعات Proctor Mode، وتصدير شهادات PDF وملفات Canvas/Moodle CSV أوفلاين.",
     micro_cta_store: "تحميل مجاني من Microsoft Store",
-    micro_cta_manual: "المانيوال المصوّر (12 صفحة PDF)",
+    micro_cta_page: "صفحة المواصفات الكاملة ←",
+    micro_cta_uni: "ملف الجامعات",
+    micro_cta_manual: "المانيوال (12 صفحة PDF)",
     ftab_dipole: "خريطة 3D EP وثنائي القطب",
     ftab_leads: "مقارنة الحالات والطوارئ",
     ftab_cases: "72 حالة إكلينيكية",
@@ -194,7 +202,7 @@ const TRANSLATIONS = {
     flt_study: "أنظمة مذاكرة",
     flt_eng: "هندسة وأدوات",
     p_micro:
-      "الإصدار الرائد v5.0: معمل ميكروبيولوجيا 3D من 3 بنشات، 48 ميكروب، 16 ميديا، 5 عدسات ميكروسكوب، كاليبر Kirby-Bauer رقمي، MALDI-TOF وWet-Lab QC وكتاب 49 صفحة وامتحان OSPE من 100 نقطة — مجاني 100%.",
+      "الإصدار الجامعي v5.1: معمل ميكروبيولوجيا 3D من 3 بنشات، 48 ميكروب، 16 ميديا، 5 عدسات، كاليبر CLSI M100 + EUCAST v14.0، MALDI-TOF وWet-Lab QC، وضع Proctor Mode وتصدير PDF وLMS CSV — مجاني 100%.",
     p_ecg:
       "المشروع الرائد v4.1: محاكي قلب 3D وخريطة EP ومقارنة تفريقية وإنعاش ACLS عبر 72 حالة إكلينيكية.",
     p_resp:
@@ -384,23 +392,23 @@ const MICROLAB_TABS = {
   optics: {
     img: "assets/microlab_optics.jpg",
     en: {
-      title: "5 Microscope Optical Modes & Interactive Kirby-Bauer Caliper",
-      body: "Switch live between Brightfield 100x Oil Immersion, 365nm UV Epifluorescence (Auramine-Rhodamine & Calcofluor), Darkfield Spirochetes, Phase-Contrast, and Hanging-Drop Motility (with 25°C/37°C toggle) — plus a draggable digital Vernier Caliper for CLSI M100 antibiotic disk diffusion & E-Test MIC strips.",
+      title: "5 Microscope Optical Modes & Dual CLSI M100 / EUCAST v14.0 Caliper",
+      body: "Switch live between Brightfield 100x Oil Immersion, 365nm UV Epifluorescence (Auramine-Rhodamine & Calcofluor), Darkfield Spirochetes, Phase-Contrast, and Hanging-Drop Motility (25°C/37°C) — plus a draggable digital Vernier Caliper & E-Test MIC engine with 1-click CLSI M100 Ed34 <-> EUCAST v14.0 breakpoints (including Increased Exposure & ATU alerts).",
     },
     ar: {
-      title: "5 أوضاع بصرية للمايكروسكوب وكاليبر Kirby-Bauer الرقمي التفاعلي",
-      body: "بدّل مباشرة بين Brightfield بزيت الغمر 100x، والأشعة الفوق بنفسجية 365nm UV (لعصيات الدرن والفطريات)، والـ Darkfield للولبيات، والـ Phase-Contrast، والحركة الحية مع تبديل حرارة 25°/37° — بالإضافة إلى كاليبر رقمي لقياس هالات المضادات الحيوية بالمليمتر حسب CLSI M100.",
+      title: "5 أوضاع بصرية للمايكروسكوب وكاليبر CLSI M100 / EUCAST v14.0 التفاعلي",
+      body: "بدّل مباشرة بين Brightfield بزيت الغمر 100x، والأشعة فوق البنفسجية 365nm UV، والـ Darkfield للولبيات، والـ Phase-Contrast، والحركة الحية 25°/37° — بالإضافة إلى كاليبر رقمي لقياس هالات المضادات الحيوية بالمليمتر بتبديل فوري بين CLSI M100 وEUCAST v14.0.",
     },
   },
   hospital: {
     img: "assets/microlab_diagnostics.jpg",
     en: {
-      title: "MALDI-TOF MS, Wet-Lab QC, 49-Page Book & 100-Pt Blind OSPE",
-      body: "Inspect TSI/IMViC/CAMP enzyme color chemistry in Visual Zoom Lab, read MALDI-TOF m/z spectra, VITEK 2 antibiograms & qPCR curves, run 121°C Autoclave spore QC and 1 uL Urine CFU counts, study from the 49-page illustrated textbook & 48×48 compare matrix, and earn Distinction on timed OSPE exams with SYST-XXXX codes.",
+      title: "MALDI-TOF MS, Wet-Lab QC, Proctor Mode & Native PDF / LMS CSV",
+      body: "Inspect TSI/IMViC/CAMP chemistry popovers, MALDI-TOF m/z spectra, VITEK 2 antibiograms & Wet-Lab QC — plus v5.1 Instructor Proctor Lock, deterministic UNIV-XXXX multi-station OSPE circuits, tamper-evident VERIFY-XXXXXXXX seals, native C99 PDF 1.4 transcripts, and Canvas/Moodle/Blackboard gradebook CSV.",
     },
     ar: {
-      title: "أجهزة المستشفى (MALDI-TOF وWet-Lab QC) وكتاب 49 صفحة وامتحان OSPE",
-      body: "افحص تغيّر ألوان الـ TSI/IMViC/CAMP، واقرأ أطياف MALDI-TOF وجداول VITEK 2 ومنحنيات qPCR، وطبق فحوصات Wet-Lab QC (عدّ البول، ميكرودايليوشن 96 بئر، تعقيم الأوتوكلاف 121°)، وذاكر من الكتاب المصوّر (49 صفحة) ومقارنة 48×48، واختبر نفسك في امتحان OSPE من 100 نقطة مع تصدير شهادات PDF.",
+      title: "MALDI-TOF وWet-Lab QC ووضع مراقبة الجامعات وتصدير PDF وLMS CSV",
+      body: "افحص كيمياء TSI/IMViC/CAMP وأطياف MALDI-TOF وجداول VITEK 2 وفحوصات Wet-Lab QC — مع وضع Proctor Lock للامتحانات، ومسارات UNIV-XXXX متعددة المحطات، وختم التحقق VERIFY-XXXXXXXX، وتصدير فوري لملفات PDF 1.4 وCSV متوافقة مع Canvas وMoodle وBlackboard.",
     },
   },
 };
