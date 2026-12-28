@@ -34,14 +34,14 @@ const TRANSLATIONS = {
     flagship_title: "Micro-Lab 3D, ECG-Master Studio™ & AqarDesk",
     flagship_sub:
       "Three native Windows desktop suites engineered by SYSTOLAR™ Studio — 3D clinical microbiology & OSPE simulation, 3D cardiac electrophysiology, and offline commercial property accounting.",
-    micro_kicker: "v5.1 UNIVERSITY EDITION · PURE C99 + OPENGL 3.3 CORE",
-    micro_name: "SYSTOLAR™ Micro-Lab 3D v5.1",
-    mtab_lab: "3-Bench 3D Lab",
-    mtab_optics: "5 Optics & CLSI/EUCAST",
-    mtab_hospital: "Proctor OSPE & LMS",
-    micro_box_title: "Walk-Around 3-Bench Clinical Microbiology Workstation",
+    micro_kicker: "v5.2 UNIVERSITY TEACHING EDITION · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "SYSTOLAR™ Micro-Lab 3D v5.2",
+    mtab_lab: "10 Teaching Labs",
+    mtab_optics: "Beta-Hemolysis & Kohler",
+    mtab_hospital: "CAP PDF & OSPE",
+    micro_box_title: "10-Session University Teaching Lab & Authentic Aseptic 3D Bench",
     micro_desc:
-      "Master real aseptic microbiology from Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack) to Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope) and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) — now with live CLSI M100 + EUCAST v14.0 breakpoints, Proctor Mode, and native PDF/LMS CSV transcripts.",
+      "Adopt across an entire semester with 10 Guided University Practical Labs (LAB-01 to LAB-10), Instructor Lecture-Hall Projector Demo Mode, strict Flame → Cool → Dip → Streak aseptic loop physics, backlit golden-amber Beta-hemolysis, Kohler 100x photomicrographs, dual CLSI M100 + EUCAST v14.0 breakpoints, CAP/ISO-15189 Vector PDF 1.4 dossiers, 1280×720 certificates, and built-in Proctor OSPE + LMS CSV.",
     micro_cta_store: "Download Free on Microsoft Store",
     micro_cta_page: "Product Specs & FAQ →",
     micro_cta_uni: "For Universities",
@@ -71,7 +71,7 @@ const TRANSLATIONS = {
     flt_study: "Study Systems",
     flt_eng: "Engineering",
     p_micro:
-      "Flagship v5.1 University Edition 3-Bench clinical microbiology workstation: 48 pathogens, 16 media, 5 microscope optics, live CLSI M100 + EUCAST v14.0 caliper, MALDI-TOF/VITEK 2, Wet-Lab QC, Proctor Mode, and native PDF/LMS CSV transcripts.",
+      "Flagship v5.2 University Teaching Edition: 10-Session Guided Practical Curriculum (LAB-01–LAB-10), Lecture-Hall Projector Demo Mode, backlit Beta-hemolysis & Kohler 100x optics, strict aseptic loop physics, 48 pathogens, 16 media, 9 stains, CLSI + EUCAST v14.0, CAP/ISO-15189 Vector PDF 1.4 dossiers, 1280×720 certs & Proctor OSPE.",
     p_ecg:
       "Flagship v4.1 3D cardiac dipole & 12-lead simulator with 72 cases, EP isochrone map, side-by-side compare, and ICU ACLS mode.",
     p_resp:
@@ -165,14 +165,14 @@ const TRANSLATIONS = {
     flagship_title: "Micro-Lab 3D\u200E و ECG-Master Studio™\u200E و AqarDesk\u200E",
     flagship_sub:
       "ثلاثة تطبيقات مكتبية أصلية لنظام ويندوز من تطوير SYSTOLAR™ Studio — معمل الميكروبيولوجيا الإكلينيكية ثلاثي الأبعاد، محاكي كهرباء القلب 3D، ومحاسبة وإدارة العقارات التجارية أوفلاين.",
-    micro_kicker: "الإصدار الجامعي v5.1 · PURE C99 + OPENGL 3.3 CORE",
-    micro_name: "معمل الميكروبيولوجيا ثلاثي الأبعاد — SYSTOLAR™ Micro-Lab 3D v5.1",
-    mtab_lab: "معمل الـ 3 بنشات 3D",
-    mtab_optics: "العدسات و CLSI/EUCAST",
-    mtab_hospital: "مراقبة OSPE و PDF/LMS",
-    micro_box_title: "معمل ميكروبيولوجيا إكلينيكية كامل من 3 بنشات بنظام حر ثلاثي الأبعاد",
+    micro_kicker: "الإصدار الجامعي التدريسي v5.2 · PURE C99 + OPENGL 3.3 CORE",
+    micro_name: "معمل الميكروبيولوجيا ثلاثي الأبعاد — SYSTOLAR™ Micro-Lab 3D v5.2",
+    mtab_lab: "10 سكاشن عملية",
+    mtab_optics: "Beta-Hemolysis وKohler",
+    mtab_hospital: "تقارير CAP وOSPE",
+    micro_box_title: "منهج جامعي من 10 سكاشن عملية ومعمل 3D بواقعية بصرية وفيزيائية فائقة",
     micro_desc:
-      "تدرّب عملياً عبر 3 بنشات كاملة (الحضّانة، جرة GasPak، كابينة الأمان الحيوي، حوض الصبغة، المايكروسكوب 100x، MALDI-TOF والأوتوكلاف 121°) — الآن مع التبديل المباشر بين CLSI M100 وEUCAST v14.0، وضع مراقبة الجامعات Proctor Mode، وتصدير شهادات PDF وملفات Canvas/Moodle CSV أوفلاين.",
+      "منصة تدريس عملية متكاملة طوال الفصل الدراسي تضم 10 سكاشن موجهة (LAB-01 إلى LAB-10)، وضع الشرح بالبروجكتور، فيزياء تعقيم صارمة للإبرة (إحماء ← تبريد ← غمس ← تخطيط)، تحلل Beta-Hemolysis ذهبي مضاء خلفياً وعدسات Kohler 100x، كاليبر CLSI M100 وEUCAST v14.0، وتقارير مستشفى CAP PDF 1.4 وشهادات 1280×720 مع امتحانات OSPE المراقبة أوفلاين.",
     micro_cta_store: "تحميل مجاني من Microsoft Store",
     micro_cta_page: "صفحة المواصفات الكاملة ←",
     micro_cta_uni: "ملف الجامعات",
@@ -202,7 +202,7 @@ const TRANSLATIONS = {
     flt_study: "أنظمة مذاكرة",
     flt_eng: "هندسة وأدوات",
     p_micro:
-      "الإصدار الجامعي v5.1: معمل ميكروبيولوجيا 3D من 3 بنشات، 48 ميكروب، 16 ميديا، 5 عدسات، كاليبر CLSI M100 + EUCAST v14.0، MALDI-TOF وWet-Lab QC، وضع Proctor Mode وتصدير PDF وLMS CSV — مجاني 100%.",
+      "الإصدار الجامعي التدريسي v5.2: منهج عملي من 10 سكاشن (LAB-01–LAB-10)، وضع الشرح بالبروجكتور، تحلل Beta-Hemolysis مضاء خلفياً وعدسات Kohler 100x، فيزياء تعقيم صارمة للإبرة، 48 ميكروب، 16 ميديا، 9 صبغات، CLSI + EUCAST v14.0، وتقارير CAP PDF 1.4 وشهادات 1280×720 — مجاني 100%.",
     p_ecg:
       "المشروع الرائد v4.1: محاكي قلب 3D وخريطة EP ومقارنة تفريقية وإنعاش ACLS عبر 72 حالة إكلينيكية.",
     p_resp:
@@ -381,34 +381,34 @@ const MICROLAB_TABS = {
   lab: {
     img: "assets/microlab_bench.jpg",
     en: {
-      title: "Walk-Around 3-Bench Clinical Microbiology Workstation",
-      body: "Master real aseptic microbiology across Bench 1 (37°C Incubator, GasPak CO2/H2 Jar, Class II BSC, Bunsen flame & 16-media stack), Bench 2 (Staining Sink, 6 reagent bottles, Wood's 365nm UV & 100x Microscope), and Bench 3 (5-Tube Biochem Rack, MALDI-TOF/VITEK 2 & 121°C Autoclave) — guided by a 14-step illustrated lesson with 3D beacons.",
+      title: "10-Session University Teaching Lab & Authentic Aseptic 3D Bench",
+      body: "Teach weekly hands-on microbiology with 10 Guided Practical Labs (LAB-01 to LAB-10) and Instructor Lecture-Hall Projector Demo Mode across 3 clinical benches — enforcing strict Flame → Cool → Dip → Streak aseptic loop physics (hot-dip & empty-streak guards), dual-cone Bunsen flame, Kimwipe box, micropipette, gooseneck sink faucet with rinse particles, and 16 selective media.",
     },
     ar: {
-      title: "معمل ميكروبيولوجيا إكلينيكية كامل من 3 بنشات بنظام حر ثلاثي الأبعاد",
-      body: "تدرّب عملياً على التعقيم والزراعة عبر 3 بنشات كاملة: بنش 1 (الحضّانة 37°، جرة GasPak اللاهوائية، كابينة الأمان الحيوي BSC، لهب البنزن و16 ميديا)، بنش 2 (حوض الصبغة، 6 زجاجات كواشف، مصباح Wood's UV والمايكروسكوب 100x)، وبنش 3 (حامل الاختبارات الكيميائية، MALDI-TOF/VITEK 2 والأوتوكلاف 121°) مع درس إرشادي مصوّر من 14 خطوة.",
+      title: "منهج جامعي من 10 سكاشن عملية ومعمل 3D بواقعية بصرية وفيزيائية فائقة",
+      body: "قدّم سكاشن عملية أسبوعية عبر 10 وحدات موجهة (LAB-01 إلى LAB-10) ووضع الشرح بقاعات المحاضرات على البروجكتور عبر 3 بنشات كاملة — بفيزياء تعقيم صارمة للإبرة (إحماء ← تبريد ← غمس ← تخطيط بدون أخذ عينة تلقائي)، لهب بنزن مزدوج المخروط، حوض صبغة بماء متدفق، و16 وسطاً غذائياً.",
     },
   },
   optics: {
     img: "assets/microlab_optics.jpg",
     en: {
-      title: "5 Microscope Optical Modes & Dual CLSI M100 / EUCAST v14.0 Caliper",
-      body: "Switch live between Brightfield 100x Oil Immersion, 365nm UV Epifluorescence (Auramine-Rhodamine & Calcofluor), Darkfield Spirochetes, Phase-Contrast, and Hanging-Drop Motility (25°C/37°C) — plus a draggable digital Vernier Caliper & E-Test MIC engine with 1-click CLSI M100 Ed34 <-> EUCAST v14.0 breakpoints (including Increased Exposure & ATU alerts).",
+      title: "Backlit Golden-Amber Beta-Hemolysis, Kohler 100x Optics & CLSI/EUCAST",
+      body: "Hold 5% Sheep Blood Agar up to overhead light ([V]) to reveal unmistakable glowing golden-amber Beta-hemolysis vs bruise-green Alpha halos — inspect warm Kohler-lit 100x photomicrographs (intracellular PMNs, capsules, Clue cells, 365nm UV AFB, darkfield spirochetes, 25°C/37°C motility) and measure Kirby-Bauer/E-Test zones with live CLSI M100 Ed34 <-> EUCAST v14.0 breakpoints.",
     },
     ar: {
-      title: "5 أوضاع بصرية للمايكروسكوب وكاليبر CLSI M100 / EUCAST v14.0 التفاعلي",
-      body: "بدّل مباشرة بين Brightfield بزيت الغمر 100x، والأشعة فوق البنفسجية 365nm UV، والـ Darkfield للولبيات، والـ Phase-Contrast، والحركة الحية 25°/37° — بالإضافة إلى كاليبر رقمي لقياس هالات المضادات الحيوية بالمليمتر بتبديل فوري بين CLSI M100 وEUCAST v14.0.",
+      title: "تحلل Beta-Hemolysis المضاء خلفياً وعدسات Kohler 100x وكاليبر CLSI/EUCAST",
+      body: "ارفع طبق الدم للضوء ([V]) لرؤية هالات Beta-Hemolysis الذهبية الشفافة بوضوح تام، وافحص الشرائح بإضاءة Kohler 100x (خلايا PMN والولبيات Darkfield و365nm UV AFB والحركة الحية 25°/37°)، مع كاليبر رقمي بالتبديل الفوري بين CLSI M100 Ed34 وEUCAST v14.0.",
     },
   },
   hospital: {
     img: "assets/microlab_diagnostics.jpg",
     en: {
-      title: "MALDI-TOF MS, Wet-Lab QC, Proctor Mode & Native PDF / LMS CSV",
-      body: "Inspect TSI/IMViC/CAMP chemistry popovers, MALDI-TOF m/z spectra, VITEK 2 antibiograms & Wet-Lab QC — plus v5.1 Instructor Proctor Lock, deterministic UNIV-XXXX multi-station OSPE circuits, tamper-evident VERIFY-XXXXXXXX seals, native C99 PDF 1.4 transcripts, and Canvas/Moodle/Blackboard gradebook CSV.",
+      title: "CAP/ISO-15189 Vector PDF 1.4 Dossiers, 1280×720 Certs & Proctor OSPE",
+      body: "Export executive Pure-C99 Vector PDF 1.4 Lab Worksheets & OSPE Dossiers (with geometric Astrolabe emblem, Biochemical Sign-Out Table, vector 6-disk Antibiogram bars, PubMed PMIDs & Faculty Sign-Off), print-ready HTML reports, and 1280×720 Certificate PNGs — plus built-in Instructor Proctor Lock, deterministic UNIV-XXXX circuits, VERIFY-XXXXXXXX seals, and Canvas/Moodle/Blackboard CSV.",
     },
     ar: {
-      title: "MALDI-TOF وWet-Lab QC ووضع مراقبة الجامعات وتصدير PDF وLMS CSV",
-      body: "افحص كيمياء TSI/IMViC/CAMP وأطياف MALDI-TOF وجداول VITEK 2 وفحوصات Wet-Lab QC — مع وضع Proctor Lock للامتحانات، ومسارات UNIV-XXXX متعددة المحطات، وختم التحقق VERIFY-XXXXXXXX، وتصدير فوري لملفات PDF 1.4 وCSV متوافقة مع Canvas وMoodle وBlackboard.",
+      title: "تقارير مستشفى CAP/ISO-15189 PDF 1.4 وشهادات 1280×720 وامتحانات OSPE",
+      body: "تصدير فوري لملفات PDF 1.4 متجهة بمستوى المستشفيات (شعار SYSTOLAR، جدول الكيمياء الحيوية، رسوم Antibiogram البيانية وتوقيع المشرف) وتقارير HTML للطباعة وشهادات 1280×720 — مع وضع المراقبة Proctor Lock ومسارات UNIV-XXXX وختم VERIFY-XXXXXXXX وملفات درجات Canvas وMoodle وBlackboard.",
     },
   },
 };
